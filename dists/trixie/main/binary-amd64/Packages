@@ -1,0 +1,389 @@
+Package: fine
+Version: 0.1.5
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 1051
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 11), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), libqt6svg6, udisks2, libarchive-tools
+Recommends: breeze-icon-theme, zip, unzip, p7zip-full, xdg-utils
+Priority: optional
+Section: utils
+Filename: pool/main/f/fine/fine_0.1.5_amd64.deb
+Size: 285204
+SHA256: f97c267ec88ca2c185bc4bec95ffa33c33d1a30411abf53bc64aa72514a16ef4
+SHA1: 7e4d3726f71705e4751763e6a28d0f2dc13a1423
+MD5sum: 3ed565d9f34fbe5413fcb280cb1f7d9b
+Description: Fine - gerenciador de arquivos simples e leve
+ Gerenciador de arquivos do Perspicio OS, feito em C++ com Qt 6. Visual
+ moderno com cantos arredondados e fundo translúcido, tema claro e escuro
+ automático, lixeira, pendrives e discos externos na barra lateral.
+ .
+ A aparência vem do Perspicio UI (qml6-module-perspicio-ui).
+
+Package: pcalc
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 1053
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6svg6 (>= 6.7), libstdc++6 (>= 13.1), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Homepage: https://github.com/PerspicioOS/pcalc
+Priority: optional
+Section: math
+Filename: pool/main/p/pcalc/pcalc_0.1.0_amd64.deb
+Size: 288344
+SHA256: ec09970ddf748cf5e2b170d0f51a54561aba068561a2b5dcf2cbab8634d3787c
+SHA1: 5ece7c04dd78176067bba93444deec1c143315b6
+MD5sum: e786f17c5709ff7fcf50981592126f68
+Description: calculadora compacta do Perspicio OS
+ Calculadora nativa, compacta e minimalista do Perspicio OS, feita em C++
+ com Qt 6. Modo básico, modo científico (potências, raízes, logaritmos,
+ trigonometria em graus ou radianos, fatorial, parênteses) e conversor de
+ unidades (comprimento, massa, temperatura, área, volume, velocidade,
+ tempo e armazenamento digital). As contas são feitas em decimal, com 100
+ dígitos internos: 0,1 + 0,2 dá exatamente 0,3.
+ .
+ Histórico só neste computador, números no formato regional do sistema.
+ Sem telemetria, sem rastreamento, funciona sem internet. A aparência vem
+ do Perspicio UI (qml6-module-perspicio-ui). Instalar a PCalc não remove
+ nem substitui outras calculadoras, como a KCalc.
+
+Package: pconfig
+Version: 0.1.1
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 2333
+Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 3.3.1), libkf6configcore6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 14), zlib1g (>= 1:1.1.4), packagekit, pkexec, polkitd, libpulse0, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: accountsservice, bluez, libkscreen-bin, network-manager, plasma-workspace, polkit-kde-agent-1, power-profiles-daemon, systemsettings, upower, xdg-desktop-portal-kde
+Suggests: pstore, pulse, pci.ids
+Homepage: https://github.com/PerspicioOS/pconfig
+Priority: optional
+Section: admin
+Filename: pool/main/p/pconfig/pconfig_0.1.1_amd64.deb
+Size: 664910
+SHA256: 69a12f399cbfbffbad908fa35393e97f027365fa9fdf2b3d4027a09e6230194e
+SHA1: 2f73d183dc05d9c96f5d56c57d0c9c83d3315450
+MD5sum: ab01d64b968eb34f9805ca829880a2bd
+Description: central de configurações e atualizações do Perspicio OS
+ Reúne numa só janela as configurações essenciais do computador: aparência,
+ rede, Bluetooth, som, telas, mouse e teclado, energia, aplicativos padrão,
+ privacidade, contas, idioma e data e hora. Também procura e instala as
+ atualizações do sistema pelo APT, com histórico e aviso de reinicialização.
+ .
+ Usa os serviços que o Debian e o KDE já têm, e abre os módulos do KDE para
+ as opções avançadas. A janela nunca roda como administrador: o Polkit pede
+ autorização quando é preciso. Sem telemetria e sem serviços próprios.
+ .
+ Instalar o PConfig não remove nem substitui as Configurações do KDE.
+
+Package: perspicio-ui-gallery
+Source: perspicio-ui
+Version: 0.1.1
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 478
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 5), qml6-module-perspicio-ui (= 0.1.1), libqt6svg6
+Homepage: https://github.com/PerspicioOS/perspicio-ui
+Priority: optional
+Section: devel
+Filename: pool/main/p/perspicio-ui/perspicio-ui-gallery_0.1.1_amd64.deb
+Size: 91680
+SHA256: 013f76c52901ea064b0ad71d070e444be7b710bd1d9aa17181c57f3442e938bd
+SHA1: 95021cabb8736e793bb4bb030b2c7de261e5c15c
+MD5sum: 8c3186356354b80832e9d9813bf6ad2b
+Description: Perspicio UI Gallery - vitrine dos componentes do Perspicio UI
+ Ferramenta de desenvolvimento para ver e testar todos os componentes do
+ Perspicio UI nos temas claro e escuro antes de usá-los nos aplicativos.
+ Pacote opcional: não faz parte da instalação padrão nem da ISO do
+ Perspicio OS e não é necessário para usar nenhum aplicativo.
+
+Package: pimage
+Version: 0.1.2
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 611
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6widgets6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qt-labs-folderlistmodel, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-image-formats-plugins, qt6-svg-plugins
+Recommends: xdg-utils
+Conflicts: iris (<< 0.1.2~)
+Replaces: iris (<< 0.1.2~)
+Provides: iris (= 0.1.2)
+Homepage: https://github.com/PerspicioOS/pimage
+Priority: optional
+Section: graphics
+Filename: pool/main/p/pimage/pimage_0.1.2_amd64.deb
+Size: 184446
+SHA256: 7805b5b29e76b3e2ef54593ee4f8799520a69b6dea6e60c050ee4759681c8276
+SHA1: 249a9fa68b70a4901d797234baa504ca5d1cd351
+MD5sum: f32f3ccc306a1537ffbd224d95dbefb0
+Description: PImage - visualizador de imagens simples e leve
+ Visualizador de imagens do Perspicio OS, feito em C++ com Qt 6. Abre JPEG,
+ PNG, WebP, BMP, GIF animado, TIFF e SVG, com zoom, rotação sem alterar o
+ arquivo, tela cheia, apresentação de slides e informações da foto (EXIF).
+ Mesmo visual do Fine: cantos arredondados, fundo translúcido e tema claro
+ e escuro automático. Funciona sem internet, sem anúncios e sem rastreamento.
+ .
+ A aparência vem do Perspicio UI (qml6-module-perspicio-ui).
+ .
+ Substitui o Iris (nome antigo deste aplicativo) e aproveita os dados dele.
+
+Package: pmedia
+Version: 0.1.1
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 2715
+Depends: libavcodec61 (>= 7:7.0), libavformat61 (>= 7:7.0), libavutil59 (>= 7:7.0), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libmpv2 (>= 0.38), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6opengl6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6sql6 (>= 6.7), libstdc++6 (>= 14), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtquick-dialogs, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: breeze-icon-theme, pipewire-pulse | pulseaudio, intel-media-va-driver | va-driver-all
+Conflicts: audire (<< 0.1.1~)
+Replaces: audire (<< 0.1.1~)
+Provides: audire (= 0.1.1)
+Homepage: https://github.com/PerspicioOS/pmedia
+Priority: optional
+Section: video
+Filename: pool/main/p/pmedia/pmedia_0.1.1_amd64.deb
+Size: 745252
+SHA256: 24ad0ffdbf6926e7a25af1bd0466a1fd8575a6a42e609fe9f1ec73b93b986907
+SHA1: 8a83b34a68151145d8b216f2beee9c8261cf8d95
+MD5sum: 3e774e0d929e19d460a8ca3bd95f1427
+Description: PMedia - reprodutor universal de mídia do Perspicio OS
+ Native, lightweight and minimalist universal media player for Perspicio OS.
+ Listen. Watch. Experience.
+ .
+ Um só aplicativo para músicas, gravações, podcasts, audiolivros, vídeos e
+ filmes guardados no computador: biblioteca musical local (artistas,
+ álbuns, gêneros, pastas, favoritos, listas M3U/M3U8/PLS), interface que se
+ adapta sozinha a áudio e vídeo, reprodução sem intervalos, ReplayGain,
+ equalizador opcional de 10 bandas, minirreprodutor, legendas, faixas de
+ áudio, capítulos, retomada de onde parou e decodificação por hardware
+ (VA-API). Integração MPRIS com as teclas multimídia e o KDE Plasma.
+ .
+ O motor de reprodução é a libmpv do Debian (FFmpeg). Sem anúncios, sem
+ rastreamento, sem contas, funciona sem internet e nunca altera os
+ arquivos. Instalar o PMedia não remove nem substitui outros reprodutores
+ e não muda os aplicativos padrão.
+ .
+ Substitui o Audire (nome antigo deste aplicativo) e aproveita os dados dele.
+
+Package: ppdf
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 1304
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6pdf6 (>= 6.6.0), libqt6printsupport6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6widgets6 (>= 6.7), libstdc++6 (>= 12), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: breeze-icon-theme, xdg-utils
+Homepage: https://github.com/PerspicioOS/ppdf
+Priority: optional
+Section: text
+Filename: pool/main/p/ppdf/ppdf_0.1.0_amd64.deb
+Size: 358552
+SHA256: a8f9146ab70bbd811ee4c3ee5aedf798805a0c4618e27d481727d5c3eff81a48
+SHA1: 52f42827d44cfb2d1f0172c8d76867e040cbcc52
+MD5sum: 2be0e45841b4ce8a878e163a4570c81f
+Description: PPDF - visualizador de PDF do Perspicio OS
+ Visualizador de documentos PDF nativo, leve e minimalista do Perspicio OS,
+ feito em C++ com Qt 6. Abas, miniaturas, sumário, pesquisa, seleção e
+ cópia de texto, zoom, ajustar à largura ou à página, rolagem contínua,
+ rotação, tela cheia, impressão, documentos protegidos por senha e
+ retomada da última página lida. Renderiza só as páginas visíveis, em
+ segundo plano e com cache limitado, para continuar leve com documentos
+ extensos e digitalizados. Visual Liquid Glass do Perspicio, tema claro e
+ escuro automático.
+ .
+ Sem telemetria, sem rastreamento, funciona sem internet. Nunca executa
+ JavaScript dos documentos e pergunta antes de abrir links externos. A
+ leitura e a renderização usam o Qt PDF (PDFium); a aparência vem do
+ Perspicio UI (qml6-module-perspicio-ui). Instalar o PPDF não remove nem
+ substitui outros visualizadores (como o Okular) e não muda o aplicativo
+ padrão para PDF.
+
+Package: pshot
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 741
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6guiaddons6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.7), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6svg6 (>= 6.7), libqt6widgets6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: qt6-image-formats-plugins, xdg-desktop-portal-kde
+Homepage: https://github.com/PerspicioOS/pshot
+Priority: optional
+Section: graphics
+Filename: pool/main/p/pshot/pshot_0.1.0_amd64.deb
+Size: 202020
+SHA256: a63bb7bc0a87eed82a13b9b15dba95c55ff7a34739253911ee596794bebf5c41
+SHA1: 6d68ce7548ac971d5591a9764d16942b8a37bf83
+MD5sum: df20127dd04db684aedbe4f8d61278d0
+Description: PShot - captura e edição rápida de tela do Perspicio OS
+ Perspicio Screenshot: ferramenta de captura de tela nativa, leve e
+ minimalista do Perspicio OS, feita em C++ com Qt 6. Congela a tela,
+ seleciona tudo de início e permite mover e redimensionar a seleção;
+ copia ou salva com um clique (PNG, JPEG ou WebP). Edição rápida com
+ recorte, desenho livre, setas, retângulos, elipses, texto, marca-texto,
+ pixelização e ocultação opaca, com desfazer e refazer.
+ .
+ No KDE Plasma (Wayland) usa a interface autorizada de captura do KWin
+ (declarada no .desktop), com o portal XDG como alternativa. Sem
+ telemetria, sem rede, nunca guarda capturas sem o usuário salvar.
+ Instalar o PShot não altera o Spectacle nem os atalhos existentes.
+
+Package: pstore
+Version: 0.1.1
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 2151
+Depends: libappstream5 (>= 1.0.0), libc6 (>= 2.34), libflatpak0 (>= 1.14), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.36.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6sql6 (>= 6.7), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), appstream, packagekit, polkitd, squashfs-tools, libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: flatpak, apt-config-icons, apt-config-icons-large, breeze-icon-theme, polkit-kde-agent-1
+Suggests: libfuse2t64
+Homepage: https://github.com/PerspicioOS/pstore
+Priority: optional
+Section: admin
+Filename: pool/main/p/pstore/pstore_0.1.1_amd64.deb
+Size: 584756
+SHA256: b9b1b678863b721f409f5b3fd65a52b8dd1dd4ad67d5b17d10c7aef94393d081
+SHA1: 5a4b3ae126851217d802d143478ad04d6ae51248
+MD5sum: 2cde11e9ec9956d979dfb190dca2634b
+Description: loja de aplicativos do Perspicio OS
+ Fast, minimalist and native app store for Perspicio OS.
+ Your apps. Your choice.
+ .
+ Cada aplicativo aparece uma única vez, com os formatos disponíveis (DEB e
+ Flatpak) logo abaixo do nome. Instala, remove e atualiza pelo PackageKit e
+ pela libflatpak, com autorização do Polkit, e mostra tudo o que vai mudar
+ antes de confirmar. Também organiza arquivos AppImage locais e os coloca
+ no menu de aplicativos.
+ .
+ Sem anúncios, sem rastreamento, sem contas. Instalar a PStore não remove o
+ Discover nem muda os aplicativos padrão.
+
+Package: ptext
+Version: 0.1.1
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 1789
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf6syntaxhighlighting6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: fonts-hack | fonts-dejavu-core, breeze-icon-theme, xdg-utils
+Conflicts: textus (<< 0.1.1~)
+Replaces: textus (<< 0.1.1~)
+Provides: textus (= 0.1.1)
+Homepage: https://github.com/PerspicioOS/ptext
+Priority: optional
+Section: editors
+Filename: pool/main/p/ptext/ptext_0.1.1_amd64.deb
+Size: 512148
+SHA256: 00daceaac8e891becb4a9443bec97733f51bf4131127066cc335bd6d7f858538
+SHA1: f906d80eaa57d0cf6515e973b4f63c879f3507d1
+MD5sum: 2953429ce60f187a625239e47470681f
+Description: PText - editor de texto do Perspicio OS
+ Editor de texto nativo, leve e minimalista do Perspicio OS, feito em C++
+ com Qt 6. Simples para uma anotação, eficiente para arquivos de
+ configuração e capaz para código: abas, destaque de sintaxe para centenas
+ de linguagens, pesquisa e substituição com expressões regulares, ir para
+ a linha, codificações (UTF-8, UTF-16, ISO-8859-1, Windows-1252 e outras)
+ e finais de linha preservados, recuperação automática de documentos não
+ salvos e visualização rápida de arquivos muito grandes. Visual Liquid
+ Glass do Perspicio, tema claro e escuro automático.
+ .
+ Sem telemetria, sem rastreamento, funciona sem internet. O destaque de
+ sintaxe usa o KSyntaxHighlighting (KDE); a aparência vem do Perspicio UI
+ (qml6-module-perspicio-ui). Instalar o PText não remove nem substitui
+ outros editores e não muda o editor padrão.
+ .
+ Substitui o Textus (nome antigo deste aplicativo) e aproveita os dados dele.
+
+Package: pulse
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 938
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 11), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: pci.ids
+Homepage: https://github.com/PerspicioOS/pulse
+Priority: optional
+Section: utils
+Filename: pool/main/p/pulse/pulse_0.1.0_amd64.deb
+Size: 262140
+SHA256: 8dc3c79350b867cd25e63f777428164d58124ae343d6c3674e9d3a2e20192896
+SHA1: 219556926113ef86a09d2b1e9e12bbc4ca98c83d
+MD5sum: ed5c960f73751e09f9bcbf5d622ceeb1
+Description: monitor de sistema leve do Perspicio OS
+ Mostra o uso de CPU, memória, disco, rede, placa de vídeo e temperaturas,
+ os discos e partições, os dados do computador e a lista de processos, que
+ podem ser encerrados com confirmação. Lê /proc e /sys diretamente, sem
+ serviços em segundo plano, e para de trabalhar quando está minimizado.
+ .
+ Sem telemetria e sem internet. Instalar o Pulse não remove nem substitui
+ o Monitor do Sistema do KDE.
+
+Package: pzip
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 1067
+Depends: libarchive13t64 (>= 3.4.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6widgets6 (>= 6.7), libstdc++6 (>= 14), zlib1g (>= 1:1.2.6), 7zip, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: breeze-icon-theme, shared-mime-info
+Suggests: 7zip-rar
+Homepage: https://github.com/PerspicioOS/pzip
+Priority: optional
+Section: utils
+Filename: pool/main/p/pzip/pzip_0.1.0_amd64.deb
+Size: 290896
+SHA256: 1993299b3adab9558a43a2ed702654a6ca1cffb6bcd5b09a4c96c309c7bf2a9d
+SHA1: 4eadfa531b7a7ee9cb273f09136d07da4ff76ec0
+MD5sum: 7b08e1f83a0801dc4a52570112e9c81e
+Description: arquivos compactados do Perspicio OS
+ Gerenciador de arquivos compactados nativo do Perspicio OS, feito em C++
+ com Qt 6. Abre, cria e extrai ZIP, 7Z, TAR, GZ, XZ e BZ2, e extrai RAR.
+ Aceita senha em ZIP e 7Z, extração seletiva e arrastar e soltar.
+ .
+ A extração não segue links nem sai da pasta escolhida, confere a
+ integridade e interrompe arquivos feitos para encher o disco. Sem
+ telemetria e sem internet. A aparência vem do Perspicio UI.
+ .
+ RARs protegidos por senha precisam do pacote 7zip-rar (non-free).
+ Instalar o PZip não remove nem substitui o Ark.
+
+Package: qml6-module-perspicio-ui
+Source: perspicio-ui
+Version: 0.1.1
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 1509
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Multi-Arch: same
+Homepage: https://github.com/PerspicioOS/perspicio-ui
+Priority: optional
+Section: libs
+Filename: pool/main/p/perspicio-ui/qml6-module-perspicio-ui_0.1.1_amd64.deb
+Size: 191348
+SHA256: 1bb24d9a6ecff86a0a1807b6c350fcfa3c1c46bac17e1f4f61308db14e4ff055
+SHA1: 4285e3293a579868bf712fa794a6b62aca644b95
+MD5sum: a7404c1e6c5cd2d6ae3643b559cb0da0
+Description: Perspicio UI - biblioteca de interfaces do Perspicio OS (módulo QML)
+ Componentes visuais compartilhados pelos aplicativos nativos do Perspicio OS:
+ tema claro e escuro, janela Liquid Glass com desfoque do KWin, barra de
+ título, botões, campos, menus, caixas de diálogo, barra lateral e avisos.
+ .
+ Os aplicativos usam com "import Perspicio.UI". Sem rede, sem telemetria.
+
+Package: vox
+Version: 0.1.1
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 970
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 11), libvterm0 (>= 0.3), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Recommends: fonts-hack | fonts-dejavu-core, breeze-icon-theme
+Provides: x-terminal-emulator
+Homepage: https://github.com/PerspicioOS/vox
+Priority: optional
+Section: x11
+Filename: pool/main/v/vox/vox_0.1.1_amd64.deb
+Size: 287648
+SHA256: 55fef7015738546b6abbe64a4f980fd55409bff88e99f5982ff86619141ce240
+SHA1: b9fbccbf08c4731e10d66fa3d30286d56acc2b92
+MD5sum: fe63afa93273569f920055f94d9131d1
+Description: Vox - terminal do Perspicio OS
+ Emulador de terminal do Perspicio OS, feito em C++ com Qt 6. Funciona com
+ os shells instalados (Bash, Zsh, Fish) e com programas de tela cheia como
+ nano, vim, htop, less, tmux e SSH. Abas, pesquisa, 16/256 cores e cor real
+ (true color), Unicode, tema claro e escuro automático e o visual Liquid
+ Glass do Perspicio. Sem telemetria, sem rastreamento, funciona sem internet.
+ .
+ A emulação usa a libvterm; a aparência vem do Perspicio UI
+ (qml6-module-perspicio-ui). Instalar o Vox não remove nem substitui
+ outros terminais.
+

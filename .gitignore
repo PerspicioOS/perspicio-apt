@@ -1,0 +1,6 @@
+/db/
+/logs/
+*.rev
+*.asc
+*private*
+*.key

@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Perspicio OS
+Label: Perspicio OS
+Suite: alpha
+Codename: trixie
+Date: Mon, 21 Dec 2026 22:47:36 UTC
+Architectures: amd64
+Components: main
+Description: Official Perspicio OS package repository
+MD5Sum:
+ 8f46eceb7e0f2709c59d998003b2fea2 23711 main/binary-amd64/Packages
+ ed484ef34337ada77e084ad4be5806f5 7005 main/binary-amd64/Packages.gz
+ a211d9a75aaa5ca31b62e39a873cac20 146 main/binary-amd64/Release
+SHA1:
+ eb97e3fe6919040da04769f77e8947ec39448720 23711 main/binary-amd64/Packages
+ 98785dff435b8c1fbf8fbedaa59b5da2b2d1ff24 7005 main/binary-amd64/Packages.gz
+ 078c53f41bd61a8d9e3ec78b739583f97f0c29b8 146 main/binary-amd64/Release
+SHA256:
+ 40f6d77adfd6bffa4fcafc0ac4517c510243ff418dd9f885b2259a5b47aa378f 23711 main/binary-amd64/Packages
+ 2c0e0baed94689cd1fdc46da0cc07c3dce2aaff48563bfb9442f411b5b8929fb 7005 main/binary-amd64/Packages.gz
+ e2b61f467cc608c97f1317f133a8269c42f5527181d38ed512b02bd9f54e4c5f 146 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEkog11rGJXb7yamoL2nFCzqSFjekFAmsprJEACgkQ2nFCzqSF
+jen+HRAAxr7VNfGhevly5mqxv+d7Ktx3U2JxenfmuAhYxz5gZsa+AGx5xkVwugIM
+U6uaMOc5yIc/ZSfMuF4CbJGoju2+8aewK2QBWdEPYj7tMHS9Il3ZZEuFoEoR8owa
+gHKR8OKYkE7XnZ/HRkTjXz+WX9HWOvxXMIl9/yuIJKq0k+lqudLgJU5cUkf5bt8R
+mEnpRwsvcycUrlOadv4+I7RPH10N4ykr3VIM4oen9c84vJNwb204YtwfwQ5BOuMU
+CP/lVqCZSamjd5PllyWdm3F1Dm1bC3zYOvTdJ/FQclsTKmDpYMvscFiRVWVZ5v9W
+LDCqpiDEg7Pp9yvFDvnNVSIRzZzgIJq/21splMs6FAflAjB38qDkW5H0qLj/q4XG
+C+0nP/EaQ/dJcoVI5zjfE5UBnqxwDGtS6m6IwBUjTmBpfP8yBqiCj2V7gpoAFhpT
+GwDH1kNowvuEXdnx+ev8+804wklLJxpcsWX7tnoJYY9Kzc6DftCF0Cz6+5FzTVxy
+U+mwLvfrtrDR0I69z/y4aWvIkRyFaGgG4KXx60x4xAhNKbWJb4v6H8lpkfvqe9B0
+ReVUIocnwRAChc1zyeFiagQXnWivDFOhZ4lU7jNOVoZcVVCO4bIlcPxSdsoRqEsa
+6bn4cAWrD1KyR6BtaEvvhlzofCRaLIlY8vawDk7ioycHuPdEpXs=
+=u3uV
+-----END PGP SIGNATURE-----
