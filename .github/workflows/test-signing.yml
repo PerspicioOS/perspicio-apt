@@ -1,0 +1,44 @@
+name: Test GPG Signing
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  signing-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Test GPG signing
+        env:
+          GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+          GPG_FINGERPRINT: ${{ secrets.GPG_FINGERPRINT }}
+        run: |
+          set -euo pipefail
+
+          export GNUPGHOME="$(mktemp -d)"
+          chmod 700 "$GNUPGHOME"
+          trap 'gpgconf --kill gpg-agent; rm -rf "$GNUPGHOME"' EXIT
+
+          printf '%s\n' "$GPG_PRIVATE_KEY" | gpg --batch --import
+
+          echo "Perspicio OS - Automated Signing Test" > test.txt
+
+          printf '%s\n' "$GPG_PASSPHRASE" | gpg \
+            --batch --yes \
+            --pinentry-mode loopback \
+            --passphrase-fd 0 \
+            --local-user "${GPG_FINGERPRINT}!" \
+            --armor --clearsign \
+            --output test.txt.asc test.txt
+
+          gpgv --keyring "$PWD/perspicio-archive-keyring.gpg" \
+            test.txt.asc
+
+          echo "Perspicio OS signing test successful."
