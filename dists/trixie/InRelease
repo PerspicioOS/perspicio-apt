@@ -5,7 +5,7 @@ Origin: Perspicio OS
 Label: Perspicio OS
 Suite: alpha
 Codename: trixie
-Date: Tue, 22 Dec 2026 18:17:24 UTC
+Date: Tue, 22 Dec 2026 18:39:52 UTC
 Architectures: amd64
 Components: main
 Description: Official Perspicio OS package repository
@@ -23,17 +23,17 @@ SHA256:
  e2b61f467cc608c97f1317f133a8269c42f5527181d38ed512b02bd9f54e4c5f 146 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEjvX26tCvryCwU14ifYgj9C5DwgkFAmsqvrQACgkQfYgj9C5D
-wgnTGA/8DzBs6qOjjRz4DIqrUSfrRNi1oX90hgMmzrD5IF9ksEsJQCmOuc/8/93K
-D8Trjw6kCaYtby0IpD/M+kVwFj6VttCMNt9fZ5av1PSlVfIyHEkU5FOpZkAku9IO
-6YixYm7tCQbRAVKyI5qorJIoIUrehjGhMkmJM1j5lrfl+KolOmEVBzqwiPO/LxM+
-nKMxFtV3T2W5ITU4Lme4xJmm23wa+sLrGg5/DBNraFxxmWuZNjDeQJUh9xnIrX0U
-5YYThrE14lQPC8eaWYA7DaLfDs/7VI1+6dXa9NXnhg+FdKm76juyWTF1TIvyuRnc
-laiXtm10pvsb/T/FVeo2Ni39DvXhoM85pbxHEYIhxbdXdMjOcQU0Mvei0QTUb9hT
-FNDXJkXQtgGOAKqCcqP7wOODnPv/6XzFDHlWKndM3dWPrOyFjyxHoesUHL50QzAe
-HCOZTk8fY4e1O7/ePTnwU/1iLa1NoKDxIPDFsz8CMY7z4R9XwbT4FAwg3QwCDMLj
-duofs1eObKEHKvxaXnEa5RR94UoJ6LTjkSVvHg3lw8YNVyG8XkXzIExe2WB05W3+
-jr3Yxi4Wg2xLP01J0lFprDI5U5CPpH2Mvom9mU3jYVniIIOPXnBLlDFExdcvPlyy
-1xjCnWVdImX+sXzjjst+IgvYGUsMpi7dz1AZpgTm65mGsW0TTyI=
-=ZrME
+iQIzBAEBCgAdFiEEjvX26tCvryCwU14ifYgj9C5DwgkFAmsqw/gACgkQfYgj9C5D
+wgkePhAAiSXe68N/Xy3se+35zOveFwt813L1qGLiSIxoh2mn8MJ7g6Gld0W60Az9
+5RnpytO4X3Ll8Me5PEmL4qj+PKxqmliIqJmd122Gj14mhUyuPNUi5ZW+PHEhLk9y
+we/DfpW1KoULy1ddbnMn4ciECfpEhmljFRDbCy+e4l4bucHYvYf5aJCKOirOViLb
+I5CkiXzZhqpgLINpEh/hiwkEFLEFuZi/VdWS0tw9ro1YuJJmZtymcqm84Y/NEBRI
+DIxCOc+HWaLrsAwPPC7jQJdKnvoZjdYXi+89Q5Z+Kku/qrquNi/GalNJrxu+8ccc
+Jb2el1acj7FSmDsGVSatULT30+WHnUkvvkhPgJo678boIhdQHcRHVhIFBWB4EJcN
++31/QTyrwiu64QHmuC7Wlhg25B3ihMBLbzbO2uwANhmo4+74sN+zkn0il4lbkEZF
+u45aSwhXMbs/wgtmHTWC5VjLb+B7VTTu3IqZ1MLY3L1WqUNv7ySv/0Febg055W56
+EY2Tb+rUcdJw7TzEjnCIA0CH/BHKdXwDpnvg2mGamYFn7SSGKyLm2RTJFi2TUvJH
++mR7ALP+nZvRFteUBsY5hxZgdp4h7wkjd0WGCMX8xTfYrbNknrkLDg0dorbfYgR3
+BAbklvwv2fEyF3UwVpJHNJfGyUfRC0SW5GwUGBK6eDOLmgg1RR0=
+=bWvr
 -----END PGP SIGNATURE-----
