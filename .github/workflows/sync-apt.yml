@@ -5,10 +5,7 @@ on:
   schedule:
     - cron: "17 * * * *"
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: pages
@@ -16,6 +13,9 @@ concurrency:
 
 jobs:
   sync:
+    permissions:
+      contents: write
+      pages: read
     runs-on: ubuntu-latest
 
     steps:
@@ -131,6 +131,9 @@ jobs:
           path: public
 
   deploy:
+    permissions:
+      pages: write
+      id-token: write
     needs: sync
     runs-on: ubuntu-latest
 
