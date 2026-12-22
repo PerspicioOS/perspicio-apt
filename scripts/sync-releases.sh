@@ -40,6 +40,10 @@ while IFS= read -r repo; do
         esac
 
         case "$repo:$package" in
+            pimage:iris|ptext:textus|pmedia:audire)
+                echo "Ignorando pacote legado: $package"
+                continue
+                ;;
             perspicio-ui:qml6-module-perspicio-ui) ;;
             perspicio-ui:perspicio-ui-gallery) ;;
             *)
