@@ -237,21 +237,21 @@ Description: PShot - captura e edição rápida de tela do Perspicio OS
  Instalar o PShot não altera o Spectacle nem os atalhos existentes.
 
 Package: pstore
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 2151
-Depends: libappstream5 (>= 1.0.0), libc6 (>= 2.34), libflatpak0 (>= 1.14), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.36.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6sql6 (>= 6.7), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), appstream, packagekit, polkitd, squashfs-tools, libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Installed-Size: 1662
+Depends: libappstream5 (>= 1.0.0), libc6 (>= 2.34), libflatpak0 (>= 1.14), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.36.0), libglx0, libopengl0, libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6sql6 (>= 6.7), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), appstream, packagekit, polkitd, squashfs-tools, libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Recommends: flatpak, apt-config-icons, apt-config-icons-large, breeze-icon-theme, polkit-kde-agent-1
 Suggests: libfuse2t64
 Homepage: https://github.com/PerspicioOS/pstore
 Priority: optional
 Section: admin
-Filename: pool/main/p/pstore/pstore_0.1.1_amd64.deb
-Size: 584756
-SHA256: b9b1b678863b721f409f5b3fd65a52b8dd1dd4ad67d5b17d10c7aef94393d081
-SHA1: 5a4b3ae126851217d802d143478ad04d6ae51248
-MD5sum: 2cde11e9ec9956d979dfb190dca2634b
+Filename: pool/main/p/pstore/pstore_0.1.2_amd64.deb
+Size: 512924
+SHA256: d249e8f20a4340d07f555b743b9bff58e382e23678cc7cc26cd18370aef5dbd8
+SHA1: 620ecd9e8f446290f2bcc28e280afabeb7b10bb6
+MD5sum: 34d01fa1f19b4098f24e41d1bb6b4657
 Description: loja de aplicativos do Perspicio OS
  Fast, minimalist and native app store for Perspicio OS.
  Your apps. Your choice.
