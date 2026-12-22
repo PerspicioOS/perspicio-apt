@@ -1,0 +1,98 @@
+name: Sync APT Repository
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: perspicio-apt-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y reprepro gnupg
+
+      - name: Rebuild package database
+        run: |
+          set -euo pipefail
+
+          sed -i '/^SignWith:/d' conf/distributions
+
+          TEMP="$(mktemp -d)"
+          cp -a pool "$TEMP/"
+          rm -rf pool dists
+
+          while IFS= read -r -d '' file; do
+            reprepro -b . --export=never \
+              includedeb trixie "$file"
+          done < <(find "$TEMP/pool" -name '*.deb' -print0)
+
+          rm -rf "$TEMP"
+
+          reprepro -b . list trixie
+
+      - name: Synchronize GitHub releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash -n scripts/sync-releases.sh
+          bash scripts/sync-releases.sh
+
+      - name: Export and validate repository
+        run: |
+          reprepro -b . export trixie
+          reprepro -b . check trixie
+          reprepro -b . list trixie
+
+      - name: Sign repository
+        env:
+          GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+          GPG_FINGERPRINT: ${{ secrets.GPG_FINGERPRINT }}
+        run: |
+          set -euo pipefail
+
+          export GNUPGHOME="$(mktemp -d)"
+          chmod 700 "$GNUPGHOME"
+          trap 'gpgconf --kill gpg-agent; rm -rf "$GNUPGHOME"' EXIT
+
+          printf '%s\n' "$GPG_PRIVATE_KEY" |
+            gpg --batch --import
+
+          printf '%s\n' "$GPG_PASSPHRASE" | gpg \
+            --batch --yes \
+            --pinentry-mode loopback \
+            --passphrase-fd 0 \
+            --local-user "${GPG_FINGERPRINT}!" \
+            --output dists/trixie/InRelease \
+            --clearsign dists/trixie/Release
+
+          printf '%s\n' "$GPG_PASSPHRASE" | gpg \
+            --batch --yes \
+            --pinentry-mode loopback \
+            --passphrase-fd 0 \
+            --local-user "${GPG_FINGERPRINT}!" \
+            --armor \
+            --output dists/trixie/Release.gpg \
+            --detach-sign dists/trixie/Release
+
+      - name: Verify signatures
+        run: |
+          gpgv --keyring "$PWD/perspicio-archive-keyring.gpg" \
+            dists/trixie/InRelease
+
+          gpgv --keyring "$PWD/perspicio-archive-keyring.gpg" \
+            dists/trixie/Release.gpg dists/trixie/Release
+
+          echo "APT repository synchronization successful."
