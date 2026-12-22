@@ -74,6 +74,21 @@ Description: central de configurações e atualizações do Perspicio OS
  .
  Instalar o PConfig não remove nem substitui as Configurações do KDE.
 
+Package: perspicio-archive-keyring
+Version: 0.1.0
+Architecture: all
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Priority: optional
+Section: misc
+Filename: pool/main/p/perspicio-archive-keyring/perspicio-archive-keyring_0.1.0_all.deb
+Size: 4708
+SHA256: bd5218170039e3d1c9e1532edd344809ae1d27dcd5a8c07fce48cd0377f7b34f
+SHA1: 958c56086892615405999257ba6518f34480ad7d
+MD5sum: badd14f145e04cefebb13676c6abe461
+Description: Perspicio OS archive signing keys
+ Contains the public OpenPGP keys used to authenticate
+ the official Perspicio OS APT repository.
+
 Package: perspicio-ui-gallery
 Source: perspicio-ui
 Version: 0.1.1
