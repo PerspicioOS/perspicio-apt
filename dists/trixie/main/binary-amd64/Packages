@@ -230,23 +230,23 @@ Description: Perspicio UI Gallery - vitrine dos componentes do Perspicio UI
  Perspicio OS e não é necessário para usar nenhum aplicativo.
 
 Package: pimage
-Version: 0.1.2
+Version: 0.1.3
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 611
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6widgets6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qt-labs-folderlistmodel, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-image-formats-plugins, qt6-svg-plugins
+Installed-Size: 602
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6widgets6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qt-labs-folderlistmodel, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-image-formats-plugins, qt6-svg-plugins
 Recommends: xdg-utils
 Conflicts: iris (<< 0.1.2~)
 Replaces: iris (<< 0.1.2~)
-Provides: iris (= 0.1.2)
+Provides: iris (= 0.1.3)
 Homepage: https://github.com/PerspicioOS/pimage
 Priority: optional
 Section: graphics
-Filename: pool/main/p/pimage/pimage_0.1.2_amd64.deb
-Size: 184446
-SHA256: 7805b5b29e76b3e2ef54593ee4f8799520a69b6dea6e60c050ee4759681c8276
-SHA1: 249a9fa68b70a4901d797234baa504ca5d1cd351
-MD5sum: f32f3ccc306a1537ffbd224d95dbefb0
+Filename: pool/main/p/pimage/pimage_0.1.3_amd64.deb
+Size: 168096
+SHA256: 9ee7eb504c931a2769cf374781897dfebe00d3201c20cb5ab07fa2bdcabf87db
+SHA1: 800e1a73e1454add0e3ce4bdd91a76d078612998
+MD5sum: 5ad0c0e9e4ead116dd04e5d73566c9a4
 Description: PImage - visualizador de imagens simples e leve
  Visualizador de imagens do Perspicio OS, feito em C++ com Qt 6. Abre JPEG,
  PNG, WebP, BMP, GIF animado, TIFF e SVG, com zoom, rotação sem alterar o
@@ -259,23 +259,23 @@ Description: PImage - visualizador de imagens simples e leve
  Substitui o Iris (nome antigo deste aplicativo) e aproveita os dados dele.
 
 Package: pmedia
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 2715
-Depends: libavcodec61 (>= 7:7.0), libavformat61 (>= 7:7.0), libavutil59 (>= 7:7.0), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libmpv2 (>= 0.38), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6opengl6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6sql6 (>= 6.7), libstdc++6 (>= 14), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtquick-dialogs, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Installed-Size: 2744
+Depends: libavcodec61 (>= 7:7.1.6), libavformat61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libmpv2 (>= 0.38), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6opengl6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6sql6 (>= 6.7), libstdc++6 (>= 5), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtquick-dialogs, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Recommends: breeze-icon-theme, pipewire-pulse | pulseaudio, intel-media-va-driver | va-driver-all
 Conflicts: audire (<< 0.1.1~)
 Replaces: audire (<< 0.1.1~)
-Provides: audire (= 0.1.1)
+Provides: audire (= 0.1.2)
 Homepage: https://github.com/PerspicioOS/pmedia
 Priority: optional
 Section: video
-Filename: pool/main/p/pmedia/pmedia_0.1.1_amd64.deb
-Size: 745252
-SHA256: 24ad0ffdbf6926e7a25af1bd0466a1fd8575a6a42e609fe9f1ec73b93b986907
-SHA1: 8a83b34a68151145d8b216f2beee9c8261cf8d95
-MD5sum: 3e774e0d929e19d460a8ca3bd95f1427
+Filename: pool/main/p/pmedia/pmedia_0.1.2_amd64.deb
+Size: 686256
+SHA256: 0702beab6588907976f8a73d1b8450c356c73c036d44a616a3755da11efa3320
+SHA1: 1198c89214e8a451f3d130ea64ea31199836a202
+MD5sum: ef08cb6e779a71f34de6a81b72a069c6
 Description: PMedia - reprodutor universal de mídia do Perspicio OS
  Native, lightweight and minimalist universal media player for Perspicio OS.
  Listen. Watch. Experience.
@@ -385,23 +385,23 @@ Description: loja de aplicativos do Perspicio OS
  Discover nem muda os aplicativos padrão.
 
 Package: ptext
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 1789
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf6syntaxhighlighting6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Installed-Size: 1835
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6syntaxhighlighting6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Recommends: fonts-hack | fonts-dejavu-core, breeze-icon-theme, xdg-utils
 Conflicts: textus (<< 0.1.1~)
 Replaces: textus (<< 0.1.1~)
-Provides: textus (= 0.1.1)
+Provides: textus (= 0.1.2)
 Homepage: https://github.com/PerspicioOS/ptext
 Priority: optional
 Section: editors
-Filename: pool/main/p/ptext/ptext_0.1.1_amd64.deb
-Size: 512148
-SHA256: 00daceaac8e891becb4a9443bec97733f51bf4131127066cc335bd6d7f858538
-SHA1: f906d80eaa57d0cf6515e973b4f63c879f3507d1
-MD5sum: 2953429ce60f187a625239e47470681f
+Filename: pool/main/p/ptext/ptext_0.1.2_amd64.deb
+Size: 483388
+SHA256: 8246095aea2fc682dd90507c31418191147cc5d17df84c52f94f933846a97a48
+SHA1: 28271d8ab4caa8179dc65ce307950b6d3d6b3937
+MD5sum: cd48fb2c4cc6b83bc4eb170be4ae8137
 Description: PText - editor de texto do Perspicio OS
  Editor de texto nativo, leve e minimalista do Perspicio OS, feito em C++
  com Qt 6. Simples para uma anotação, eficiente para arquivos de
