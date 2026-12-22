@@ -18,16 +18,68 @@ jobs:
       pages: read
     runs-on: ubuntu-latest
 
+    outputs:
+      publish: ${{ steps.detect.outputs.publish }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
+      - name: Detect repository changes
+        id: detect
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+
+          bash scripts/release-manifest.sh > "$RUNNER_TEMP/releases.tsv"
+          test -s "$RUNNER_TEMP/releases.tsv"
+
+          git ls-files -z conf/ scripts/ .github/workflows/ perspicio-archive-keyring.gpg ':!conf/releases.tsv' ':!conf/config.sha256' |
+            xargs -0 sha256sum |
+            sha256sum > "$RUNNER_TEMP/config.sha256"
+
+          rebuild=false
+          publish=false
+
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]] ||
+             ! cmp -s "$RUNNER_TEMP/releases.tsv" conf/releases.tsv ||
+             ! cmp -s "$RUNNER_TEMP/config.sha256" conf/config.sha256; then
+            rebuild=true
+          fi
+
+          release_date="$(sed -n 's/^Date: //p' dists/trixie/Release)"
+          release_epoch="$(date -u -d "$release_date" +%s)"
+          now="$(date -u +%s)"
+
+          if (( now - release_epoch >= 604800 )); then
+            rebuild=true
+          fi
+
+          if [[ "$rebuild" == "true" ]]; then
+            publish=true
+          elif ! curl -fsSL --retry 3 --max-time 60 \
+              https://perspicioos.github.io/perspicio-apt/dists/trixie/InRelease \
+              -o "$RUNNER_TEMP/published-InRelease" ||
+               ! cmp -s dists/trixie/InRelease "$RUNNER_TEMP/published-InRelease"; then
+            publish=true
+          fi
+
+          echo "rebuild=$rebuild" >> "$GITHUB_OUTPUT"
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+
+          echo "Rebuild: $rebuild"
+          echo "Publish: $publish"
+
       - name: Install dependencies
+        if: steps.detect.outputs.rebuild == 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y reprepro gnupg
 
       - name: Rebuild package database
+        if: steps.detect.outputs.rebuild == 'true'
         run: |
           set -euo pipefail
 
@@ -47,6 +99,7 @@ jobs:
           reprepro -b . list trixie
 
       - name: Synchronize GitHub releases
+        if: steps.detect.outputs.rebuild == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -54,12 +107,14 @@ jobs:
           bash scripts/sync-releases.sh
 
       - name: Export and validate repository
+        if: steps.detect.outputs.rebuild == 'true'
         run: |
           reprepro -b . export trixie
           reprepro -b . check trixie
           reprepro -b . list trixie
 
       - name: Sign repository
+        if: steps.detect.outputs.rebuild == 'true'
         env:
           GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
           GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
@@ -92,6 +147,7 @@ jobs:
             --detach-sign dists/trixie/Release
 
       - name: Verify signatures
+        if: steps.detect.outputs.rebuild == 'true'
         run: |
           gpgv --keyring "$PWD/perspicio-archive-keyring.gpg" \
             dists/trixie/InRelease
@@ -102,13 +158,17 @@ jobs:
           echo "APT repository synchronization successful."
 
       - name: Save synchronized repository
+        if: steps.detect.outputs.rebuild == 'true'
         run: |
           set -euo pipefail
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add dists/ pool/
+          cp "$RUNNER_TEMP/releases.tsv" conf/releases.tsv
+          cp "$RUNNER_TEMP/config.sha256" conf/config.sha256
+
+          git add dists/ pool/ conf/releases.tsv conf/config.sha256
 
           if ! git diff --cached --quiet; then
             git commit -m "Update Perspicio OS APT repository"
@@ -116,6 +176,7 @@ jobs:
           fi
 
       - name: Prepare APT repository
+        if: steps.detect.outputs.publish == 'true'
         run: |
           mkdir -p public
           cp -a dists pool public/
@@ -123,14 +184,17 @@ jobs:
           touch public/.nojekyll
 
       - name: Configure GitHub Pages
+        if: steps.detect.outputs.publish == 'true'
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
 
       - name: Upload repository
+        if: steps.detect.outputs.publish == 'true'
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: public
 
   deploy:
+    if: needs.sync.outputs.publish == 'true'
     permissions:
       pages: write
       id-token: write
