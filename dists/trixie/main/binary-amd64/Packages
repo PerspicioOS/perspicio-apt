@@ -89,6 +89,33 @@ Description: Perspicio OS archive signing keys
  Contains the public OpenPGP keys used to authenticate
  the official Perspicio OS APT repository.
 
+Package: perspicio-branding
+Version: 0.1.0
+Architecture: all
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 15564
+Depends: breeze-icon-theme, dbus-bin, kwin-common (>= 4:6.3), libkf6config-bin, plasma-desktop (>= 4:6.3), plasma-workspace (>= 4:6.3), qml6-module-qtquick-effects
+Recommends: plymouth, plymouth-label, plymouth-themes, sddm
+Suggests: fine, pconfig, pstore, vox
+Enhances: perspicio-desktop
+Homepage: https://github.com/PerspicioOS/perspicio-branding
+Priority: optional
+Section: kde
+Filename: pool/main/p/perspicio-branding/perspicio-branding_0.1.0_all.deb
+Size: 15350180
+SHA256: 52bd295ccfd670f8ff385cb071812ed8dd734c458bdee417ba158021ff81a0a5
+SHA1: 919143582948dd78f0f7e5120280b25d8b686a6d
+MD5sum: 27f89a7744c435dba40427ff2e7a5689
+Description: identidade visual do Perspicio OS
+ Temas globais Perspicio Claro e Perspicio Escuro para o KDE Plasma, com
+ esquemas de cores, estilo do Plasma, decoração de janelas, ícones, wallpapers
+ oficiais, tela de abertura, painel inferior flutuante, tela de login (SDDM) e
+ animação de inicialização (Plymouth).
+ .
+ Instalar este pacote não muda a aparência do sistema: o comando
+ perspicio-branding ativa e desfaz o visual, por usuário ou para o computador.
+ Sem serviços residentes; nenhum arquivo do Debian ou do KDE é substituído.
+
 Package: perspicio-core
 Version: 0.1.0
 Architecture: all

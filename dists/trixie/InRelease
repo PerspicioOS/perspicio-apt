@@ -5,35 +5,35 @@ Origin: Perspicio OS
 Label: Perspicio OS
 Suite: alpha
 Codename: trixie
-Date: Tue, 22 Dec 2026 07:34:01 UTC
+Date: Tue, 22 Dec 2026 12:39:04 UTC
 Architectures: amd64
 Components: main
 Description: Official Perspicio OS package repository
 MD5Sum:
- 46b54b7add51381df7ed32a8b4192657 28629 main/binary-amd64/Packages
- d3c62d6e8f20bd81da6d2084e4fb7eb6 8583 main/binary-amd64/Packages.gz
+ ea46abe693b3735a3544fefb40907e02 29950 main/binary-amd64/Packages
+ c1426ab424a42434c5edda1da815da23 9001 main/binary-amd64/Packages.gz
  a211d9a75aaa5ca31b62e39a873cac20 146 main/binary-amd64/Release
 SHA1:
- eaca42990522dc5c55aefe58befab702b43544b2 28629 main/binary-amd64/Packages
- 9f4d3afcd354444337049dd479a830ba23098afb 8583 main/binary-amd64/Packages.gz
+ 3cdf5b3b7728b50308191dc06a4b97b031a44e9a 29950 main/binary-amd64/Packages
+ c8957c8c02439b7bbffee9587e4e51dfe8f259e9 9001 main/binary-amd64/Packages.gz
  078c53f41bd61a8d9e3ec78b739583f97f0c29b8 146 main/binary-amd64/Release
 SHA256:
- 42edd0f973a3e906da5e08e0a33deed496e0da649a394e12480576e67d2c62b5 28629 main/binary-amd64/Packages
- ae83f97a62fa804f1dc9a20de32600a43d3bc5e7df4ef4f8af77d4f2e970a6d4 8583 main/binary-amd64/Packages.gz
+ 7f26490cdff3fa022e7ff66c584cbb23442fb50880e2f86a505eebd861ffa17a 29950 main/binary-amd64/Packages
+ ea55ab3d4fbe621aa52eb28a8a1e40ef5bbc6b209fe196c6a0f70653fc4cfdd1 9001 main/binary-amd64/Packages.gz
  e2b61f467cc608c97f1317f133a8269c42f5527181d38ed512b02bd9f54e4c5f 146 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEjvX26tCvryCwU14ifYgj9C5DwgkFAmsqJ+kACgkQfYgj9C5D
-wgn5jA/8DOaFyhQWK/qmiQS/T2uOS4D4iZlexq8uMyTX5v7Rcz2i2S4zBkoxbl8m
-8uz6kdz0ik/MufIdo40TfjfvMAh7QdszJEn/86PMJkHzRXQHte/1BkipOn4dKkXd
-l/kgtx9hw6X/utyCIjOOfKlACZbjcGhXHIIawx2nDkvO4rGZUtf4gKSki22/ppg1
-aVJr4ui6FowFLMn03lWvLcWK7Vep/UlhMaRlHop2CPcC9TgLSYcCo87+CHOTSVCw
-i8AHCVDvZYJUcp8TvLbWkm4Rf3P2WGfSzFL0A719C4qd3ZQWQMqjHebEy2yuEinb
-U/xRNt/2fg3FZBVHgzWtMXJN1d5Rhs/f68lMPBPp2Nn3eThMGRHqwQzxXjp4CMhV
-9ft1oT5yz9F833rbaweEhwOZLfcsQF278vbpSYAPptCw4oJ7CF+D4rAJbIrwZ6iN
-5CegSqP//FOys1GvYVy/ch2tmAy0H/0RtpZFhyAOK6iHjacTiELTfbeNsUczsbrF
-Nzl6gT7Rk5US3PLfqFtKOZ1Lytwg9GqHft01OU1o8weF8cH4EKF7wHvC+6c6FePG
-67wfkQAwlH8WmEXF9ZDIh6MdYYiP5TARc/PFWP5y++/fL9ZE5dRaG9uO03vsmne3
-5PR9NAHuTbjRzZIobLAOcuyZiXAjIzs5f42hoaLi+zthyF0+CdU=
-=WLf0
+iQIzBAEBCgAdFiEEjvX26tCvryCwU14ifYgj9C5DwgkFAmsqb2gACgkQfYgj9C5D
+wgmyVg/8D2/SEB7lvKyivY9GSwfg4UQNifmjOtu6yJ+mD19w0IQ3HKa1WS8AEBh7
+fWmwDOCvWLXM/0o5NyQ0wfo2J6L3Lt/rLFtK3Qb1wt3WKZDiqopZiQP5ABq/lOwA
+kfgI+80wyK0KMd/+d9AE90k8/Dap7ufR+Zh2TuIcTpd4+Kd2YckC3yIPA+gt/OgY
+0CvUKffzz4GBAFaE0cO7gW3WkRKrYUUlCURGchZzWwXaIXOvHEgCFcT7YJNO3enW
+rq87DVQtIN0597Les8j2Zug5n/Gxu79hmzqGcDmDXBE8RESChozs3APREFnc9Yx2
+02B1+61L9DIxKShmqLKQIr0kDZjFukm3XbnEN52jYXWaoIIf4o5WNpEddlUveYxO
+E8c9OjfE+/rgYjzmMp9BY1lCUioqMxHoTmUiBLFMqVkbb1xlE7guUBT/Irs1Hqb3
+PKHfDJCnf/F1jE+UokaekLRiMWdqnbpSnEIS1Sl0ebe0R0x+mC5NST8zAyf31Ym+
+YnZW+P4eFBHBJ6gGXue+xDqfamuaF+iRwfMdS62pKMCmcgKudk2Y4rcmTnEf6PZZ
+A2WUXvbn7WyS09uxFaI/riYzyoVIlJqzvO1Z5M2JfCAmYTDjNVFPMfeDCrujrzV9
+hqEMeDSPIi5cJLLjJH2+6JqolcWyjOmFZpDy8qPsiwK7oWHn6Ns=
+=7srF
 -----END PGP SIGNATURE-----
