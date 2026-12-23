@@ -25,8 +25,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Verify package pool
-        run: bash scripts/verify-pool.sh
+      - name: Verify existing repository
+        run: bash scripts/verify-repository.sh
 
       - name: Detect repository changes
         id: detect
@@ -162,16 +162,9 @@ jobs:
             --output dists/trixie/Release.gpg \
             --detach-sign dists/trixie/Release
 
-      - name: Verify signatures
-        if: steps.detect.outputs.rebuild == 'true'
-        run: |
-          gpgv --keyring "$PWD/perspicio-archive-keyring.gpg" \
-            dists/trixie/InRelease
-
-          gpgv --keyring "$PWD/perspicio-archive-keyring.gpg" \
-            dists/trixie/Release.gpg dists/trixie/Release
-
-          echo "APT repository synchronization successful."
+      - name: Verify signed repository
+        if: steps.detect.outputs.publish == 'true'
+        run: bash scripts/verify-repository.sh
 
       - name: Save synchronized repository
         if: steps.detect.outputs.rebuild == 'true'
@@ -190,6 +183,10 @@ jobs:
             git commit -m "Update Perspicio OS APT repository"
             git push origin HEAD:main
           fi
+
+      - name: Verify repository before publication
+        if: steps.detect.outputs.publish == 'true'
+        run: bash scripts/verify-repository.sh
 
       - name: Prepare APT repository
         if: steps.detect.outputs.publish == 'true'

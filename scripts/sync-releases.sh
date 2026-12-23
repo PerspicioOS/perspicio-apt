@@ -5,6 +5,21 @@ cd "$(dirname "$0")/.."
 
 : "${GH_TOKEN:?GH_TOKEN não definido}"
 
+# A politica de proveniencia e obrigatoria.
+POLICY="conf/provenance-required.list"
+
+if [[ ! -f "$POLICY" || ! -r "$POLICY" || ! -s "$POLICY" ]]; then
+    echo "ERRO: politica de proveniencia ausente ou invalida" >&2
+    exit 1
+fi
+
+for required in fine vox pimage ptext pmedia ppdf pshot pcalc pzip pulse pconfig pstore perspicio-ui perspicio-core perspicio-branding; do
+    if ! grep -Fxq "$required" "$POLICY"; then
+        echo "ERRO: proveniencia obrigatoria ausente para $required" >&2
+        exit 1
+    fi
+done
+
 WORKDIR="$(mktemp -d)"
 trap 'rm -rf "$WORKDIR"' EXIT
 
@@ -61,7 +76,7 @@ while IFS= read -r repo; do
         if [[ -z "$current" ]] ||
             dpkg --compare-versions "$version" gt "$current"; then
 
-            if grep -Fxq "$repo" conf/provenance-required.list; then
+            if grep -Fxq "$repo" "$POLICY"; then
                 bash scripts/verify-provenance.sh "$repo" "$file" "$tag"
             fi
 

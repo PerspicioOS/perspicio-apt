@@ -3,6 +3,15 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
+test -d pool
+test -d dists
+
+if [[ -L pool || -L dists ]] ||
+    [[ -n "$(find pool dists -type l -print -quit)" ]]; then
+    echo "ERRO: link simbolico no repositorio." >&2
+    exit 1
+fi
+
 test -s conf/pool.sha256
 
 manifest="$(mktemp)"
