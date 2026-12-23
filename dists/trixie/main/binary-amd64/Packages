@@ -20,19 +20,19 @@ Description: Fine - gerenciador de arquivos simples e leve
  A aparência vem do Perspicio UI (qml6-module-perspicio-ui).
 
 Package: pcalc
-Version: 0.1.0
+Version: 0.1.1
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 1053
+Installed-Size: 1054
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6svg6 (>= 6.7), libstdc++6 (>= 13.1), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Homepage: https://github.com/PerspicioOS/pcalc
 Priority: optional
 Section: math
-Filename: pool/main/p/pcalc/pcalc_0.1.0_amd64.deb
-Size: 288344
-SHA256: ec09970ddf748cf5e2b170d0f51a54561aba068561a2b5dcf2cbab8634d3787c
-SHA1: 5ece7c04dd78176067bba93444deec1c143315b6
-MD5sum: e786f17c5709ff7fcf50981592126f68
+Filename: pool/main/p/pcalc/pcalc_0.1.1_amd64.deb
+Size: 288476
+SHA256: c0e12ac8be742be5a9c8b0cd1718940bfc54f8dc0369e740c897fd446cf72ea8
+SHA1: a61087cd940478b96c6beb3a2e4e8cdea404f466
+MD5sum: 94394ecb28fb6926d3b4473ac3946843
 Description: calculadora compacta do Perspicio OS
  Calculadora nativa, compacta e minimalista do Perspicio OS, feita em C++
  com Qt 6. Modo básico, modo científico (potências, raízes, logaritmos,
