@@ -25,6 +25,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
+      - name: Verify package pool
+        run: bash scripts/verify-pool.sh
+
       - name: Detect repository changes
         id: detect
         env:
@@ -36,7 +39,7 @@ jobs:
           bash scripts/release-manifest.sh > "$RUNNER_TEMP/releases.tsv"
           test -s "$RUNNER_TEMP/releases.tsv"
 
-          git ls-files -z conf/ scripts/ .github/workflows/ perspicio-archive-keyring.gpg ':!conf/releases.tsv' ':!conf/config.sha256' |
+          git ls-files -z conf/ scripts/ .github/workflows/ perspicio-archive-keyring.gpg ':!conf/releases.tsv' ':!conf/config.sha256' ':!conf/pool.sha256' |
             xargs -0 sha256sum |
             sha256sum > "$RUNNER_TEMP/config.sha256"
 
@@ -77,6 +80,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y reprepro gnupg
+          gh --version
+          gh attestation verify --help > /dev/null
 
       - name: Rebuild package database
         if: steps.detect.outputs.rebuild == 'true'
@@ -112,6 +117,17 @@ jobs:
           reprepro -b . export trixie
           reprepro -b . check trixie
           reprepro -b . list trixie
+
+      - name: Update package pool inventory
+        if: steps.detect.outputs.rebuild == 'true'
+        run: |
+          set -euo pipefail
+
+          find pool -type f -name '*.deb' -print0 |
+            LC_ALL=C sort -z |
+            xargs -0 -r sha256sum > conf/pool.sha256
+
+          bash scripts/verify-pool.sh
 
       - name: Sign repository
         if: steps.detect.outputs.rebuild == 'true'
@@ -168,7 +184,7 @@ jobs:
           cp "$RUNNER_TEMP/releases.tsv" conf/releases.tsv
           cp "$RUNNER_TEMP/config.sha256" conf/config.sha256
 
-          git add dists/ pool/ conf/releases.tsv conf/config.sha256
+          git add dists/ pool/ conf/releases.tsv conf/config.sha256 conf/pool.sha256
 
           if ! git diff --cached --quiet; then
             git commit -m "Update Perspicio OS APT repository"

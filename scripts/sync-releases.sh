@@ -15,11 +15,11 @@ while IFS= read -r repo; do
 
     gh api --paginate \
         "repos/PerspicioOS/$repo/releases" \
-        --jq '.[] | select(.draft == false) | .assets[] |
+        --jq '.[] | select(.draft == false) | .tag_name as $tag | .assets[] |
         select(.name | endswith(".deb")) |
-        [.id, .name] | @tsv' > "$WORKDIR/assets"
+        [.id, .name, $tag] | @tsv' > "$WORKDIR/assets"
 
-    while IFS=$'\t' read -r id name; do
+    while IFS=$'\t' read -r id name tag; do
         [[ -z "$id" ]] && continue
         [[ "$name" =~ ^[a-zA-Z0-9.+_~-]+\.deb$ ]] || exit 1
 
@@ -60,6 +60,10 @@ while IFS= read -r repo; do
 
         if [[ -z "$current" ]] ||
             dpkg --compare-versions "$version" gt "$current"; then
+
+            if grep -Fxq "$repo" conf/provenance-required.list; then
+                bash scripts/verify-provenance.sh "$repo" "$file" "$tag"
+            fi
 
             echo "Importando $package $version"
 
