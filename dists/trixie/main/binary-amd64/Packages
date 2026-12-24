@@ -328,7 +328,7 @@ Description: PPDF - visualizador de PDF do Perspicio OS
  padrão para PDF.
 
 Package: pshot
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
 Installed-Size: 741
@@ -337,11 +337,11 @@ Recommends: qt6-image-formats-plugins, xdg-desktop-portal-kde
 Homepage: https://github.com/PerspicioOS/pshot
 Priority: optional
 Section: graphics
-Filename: pool/main/p/pshot/pshot_0.1.1_amd64.deb
-Size: 201764
-SHA256: efce6463bc86e6411c6921a264c788eb1659b7afe33c327dabdff23e9eb34466
-SHA1: 1758a2215796f2ab636b67ab90e4e763d3ab41d2
-MD5sum: 3fdcf94f121f4a8f14e6aefffa848837
+Filename: pool/main/p/pshot/pshot_0.1.2_amd64.deb
+Size: 203696
+SHA256: 97c88c1015808e6cfcbacc736a86c444ab404058d07c3f614c4caa31252a7375
+SHA1: 6ae0770362931ffd7dda827afbb22a51e5c15670
+MD5sum: 96e99c61039e08f66286e0f51db4f820
 Description: PShot - captura e edição rápida de tela do Perspicio OS
  Perspicio Screenshot: ferramenta de captura de tela nativa, leve e
  minimalista do Perspicio OS, feita em C++ com Qt 6. Congela a tela,
