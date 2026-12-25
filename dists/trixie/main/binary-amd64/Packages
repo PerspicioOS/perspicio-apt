@@ -210,19 +210,19 @@ Description: identificação e versão do Perspicio OS
 
 Package: perspicio-ui-gallery
 Source: perspicio-ui
-Version: 0.1.2
+Version: 0.1.4
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 322
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 5), qml6-module-perspicio-ui (= 0.1.2), libqt6svg6
+Installed-Size: 347
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 5), qml6-module-perspicio-ui (= 0.1.4), libqt6svg6
 Homepage: https://github.com/PerspicioOS/perspicio-ui
 Priority: optional
 Section: devel
-Filename: pool/main/p/perspicio-ui/perspicio-ui-gallery_0.1.2_amd64.deb
-Size: 64576
-SHA256: 8627c0f91a01cd5629db4d3340ff7eadb0d89663490a7060d042cf935cf5f2ea
-SHA1: 320047398713ba81cfb404a99e96d9ac47cc8a38
-MD5sum: c8a0840092740a5a7115a48401948809
+Filename: pool/main/p/perspicio-ui/perspicio-ui-gallery_0.1.4_amd64.deb
+Size: 70336
+SHA256: 010d98189b24383d4ab39c03e9e3dd0df01ba15bb079058b22b21d3c123a4f9a
+SHA1: 511d33882170fc095d7b94f2d808c2cdfd6ab5c3
+MD5sum: 3d817676c24575d209408c0c2d8b6ac6
 Description: Perspicio UI Gallery - vitrine dos componentes do Perspicio UI
  Ferramenta de desenvolvimento para ver e testar todos os componentes do
  Perspicio UI nos temas claro e escuro antes de usá-los nos aplicativos.
@@ -473,20 +473,20 @@ Description: arquivos compactados do Perspicio OS
 
 Package: qml6-module-perspicio-ui
 Source: perspicio-ui
-Version: 0.1.2
+Version: 0.1.4
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 1509
-Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Installed-Size: 2225
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qt6-svg-plugins
 Multi-Arch: same
 Homepage: https://github.com/PerspicioOS/perspicio-ui
 Priority: optional
 Section: libs
-Filename: pool/main/p/perspicio-ui/qml6-module-perspicio-ui_0.1.2_amd64.deb
-Size: 191408
-SHA256: 95f59d276efab38cce6ef2c5f56fcb362d3549b878a5f431842e6ca0186056ef
-SHA1: 5c004dbeec6cbe8ede7aba2c9a9a58efa5b8a664
-MD5sum: 20cf484351f3110d4ff2e7c5d9aa3994
+Filename: pool/main/p/perspicio-ui/qml6-module-perspicio-ui_0.1.4_amd64.deb
+Size: 321852
+SHA256: 071bf4cf96ac146283b342f665b21a9c90f276c6583646e919bbff4f1402ddc5
+SHA1: aa54089d8490a40c3f317f2cf7cdb1072c572467
+MD5sum: 07e1f21c071f11bf7c287911856cc196
 Description: Perspicio UI - biblioteca de interfaces do Perspicio OS (módulo QML)
  Componentes visuais compartilhados pelos aplicativos nativos do Perspicio OS:
  tema claro e escuro, janela Liquid Glass com desfoque do KWin, barra de

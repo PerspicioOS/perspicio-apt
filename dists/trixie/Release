@@ -2,19 +2,19 @@ Origin: Perspicio OS
 Label: Perspicio OS
 Suite: alpha
 Codename: trixie
-Date: Thu, 24 Dec 2026 20:15:27 UTC
+Date: Fri, 25 Dec 2026 00:10:03 UTC
 Architectures: amd64
 Components: main
 Description: Official Perspicio OS package repository
 MD5Sum:
- 252724e512e040fcdcc8a45ca1ca7299 29924 main/binary-amd64/Packages
- e234210c9c4472725be98365565b6202 8993 main/binary-amd64/Packages.gz
+ adeba371f60f0ac9519f3057a1c93889 29965 main/binary-amd64/Packages
+ 5f50760ee13931d92a36b48e43554662 8994 main/binary-amd64/Packages.gz
  a211d9a75aaa5ca31b62e39a873cac20 146 main/binary-amd64/Release
 SHA1:
- 53249e0cf1ef0bbbb8e174f464af0ee5605df9ca 29924 main/binary-amd64/Packages
- 2afec64b165ec8bfd3b05c8466a55bcd9f944175 8993 main/binary-amd64/Packages.gz
+ bb3f3e4ba16fde69548615a319eeadcddabb45dc 29965 main/binary-amd64/Packages
+ 5f3bf007999704f5d56a848e659a1718b13fbbae 8994 main/binary-amd64/Packages.gz
  078c53f41bd61a8d9e3ec78b739583f97f0c29b8 146 main/binary-amd64/Release
 SHA256:
- 7d35877c890267f6aee9c13f4cae97e2c3be55465bbdb20d2cd84037b6c3beee 29924 main/binary-amd64/Packages
- 7160ec4a267ae60181e9436b167498a5d2d10093e98f13d607614bda7fd21485 8993 main/binary-amd64/Packages.gz
+ 35f7273fd62d1b0cc5946ca5a2a0133e3312c7b2e79a0e215ed8fcb6604f5785 29965 main/binary-amd64/Packages
+ 311c7996de50fd4b4fd9d4a5820a304cd19dd849b078ddd48ce681e9a9d736f0 8994 main/binary-amd64/Packages.gz
  e2b61f467cc608c97f1317f133a8269c42f5527181d38ed512b02bd9f54e4c5f 146 main/binary-amd64/Release
