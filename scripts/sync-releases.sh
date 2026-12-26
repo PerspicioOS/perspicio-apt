@@ -61,7 +61,7 @@ while IFS= read -r repo; do
                 ;;
             perspicio-ui:qml6-module-perspicio-ui) ;;
             perspicio-ui:perspicio-ui-gallery) ;;
-            perspicio-core:perspicio-core|perspicio-core:perspicio-defaults|perspicio-core:perspicio-desktop|perspicio-core:perspicio-release) ;;
+            perspicio-core:perspicio-core|perspicio-core:perspicio-defaults|perspicio-core:perspicio-desktop|perspicio-core:perspicio-release|perspicio-core:perspicio-kwin-fix) ;;
             *)
                 if [[ "$repo" != "$package" ]]; then
                     echo "Pacote inesperado: $package"
