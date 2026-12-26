@@ -74,6 +74,24 @@ Description: central de configurações e atualizações do Perspicio OS
  .
  Instalar o PConfig não remove nem substitui as Configurações do KDE.
 
+Package: pemoji
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 103
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 5), qml6-module-perspicio-ui (>= 0.1.4), qml6-module-perspicio-ui (<< 0.2~), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, fonts-noto-color-emoji, qt6-svg-plugins
+Homepage: https://github.com/PerspicioOS/pemoji
+Priority: optional
+Section: utils
+Filename: pool/main/p/pemoji/pemoji_0.1.0_amd64.deb
+Size: 41824
+SHA256: 5d2162c87ecfe94853e6a797111a0a480f98c79fc9e04e55214b074d290a57d8
+SHA1: 7e0bed1b820e6a6fa5d3a258907df20f66c6082e
+MD5sum: 8129c9d8c4ee43bbc903bb2311eab345
+Description: seletor local de emojis do Perspicio OS
+ Pesquisa em português e inglês, categorias, favoritos e recentes opcionais.
+ Usa a biblioteca Perspicio UI e não realiza conexões de rede.
+
 Package: perspicio-archive-keyring
 Version: 0.1.0
 Architecture: all
