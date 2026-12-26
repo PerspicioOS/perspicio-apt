@@ -49,10 +49,10 @@ Description: calculadora compacta do Perspicio OS
  nem substitui outras calculadoras, como a KCalc.
 
 Package: pconfig
-Version: 0.1.2
+Version: 0.1.3
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 2242
+Installed-Size: 2270
 Depends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 14), zlib1g (>= 1:1.1.4), packagekit, pkexec, polkitd, libpulse0, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Recommends: accountsservice, bluez, libkscreen-bin, network-manager, plasma-workspace, polkit-kde-agent-1, power-profiles-daemon, systemsettings, upower, xdg-desktop-portal-kde
 Suggests: pstore, pulse, pci.ids
@@ -60,11 +60,11 @@ Homepage: https://github.com/PerspicioOS/pconfig
 Priority: optional
 Section: admin
 X-PStore-Name: Settings
-Filename: pool/main/p/pconfig/pconfig_0.1.2_amd64.deb
-Size: 597752
-SHA256: aee6c53bf694d1efd67637c34c44f21218c57425b7c561dfc773144d7196bb85
-SHA1: e0406a970189151afe20bb0bed7abfb1b77ccef4
-MD5sum: 878e36dc622812e24f6106bcfcb01407
+Filename: pool/main/p/pconfig/pconfig_0.1.3_amd64.deb
+Size: 606344
+SHA256: 626df2b5848da00072f3bdaccba19955de254539ec84372c3dcc51e1b2013539
+SHA1: dbf60440584573d08b8e3631e4aed4c41425dd5f
+MD5sum: 10fa3f387afb80068c86b7338e6e80b8
 Description: central de configurações e atualizações do Perspicio OS
  Reúne numa só janela as configurações essenciais do computador: aparência,
  rede, Bluetooth, som, telas, mouse e teclado, energia, aplicativos padrão,
