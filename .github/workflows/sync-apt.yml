@@ -114,7 +114,13 @@ jobs:
       - name: Export and validate repository
         if: steps.detect.outputs.rebuild == 'true'
         run: |
+          python3 scripts/native-catalog.py > conf/native.override
+          echo "DebOverride: native.override" >> conf/distributions
+          reprepro -b . --export=never reoverride trixie
           reprepro -b . export trixie
+          awk '/^Package: / {pkg=$2} /^X-PStore-Name: / {sub(/^X-PStore-Name: /, ""); print pkg, "X-PStore-Name", $0}' \
+            dists/trixie/main/binary-amd64/Packages > "$RUNNER_TEMP/native.exported"
+          diff -u conf/native.override "$RUNNER_TEMP/native.exported"
           reprepro -b . check trixie
           reprepro -b . list trixie
 
