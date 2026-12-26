@@ -494,6 +494,33 @@ Description: monitor de sistema leve do Perspicio OS
  Sem telemetria e sem internet. Instalar o Pulse não remove nem substitui
  o Monitor do Sistema do KDE.
 
+Package: pvault
+Version: 0.1.3
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 2679
+Depends: libarchive13t64 (>= 3.2.1), libargon2-1 (>= 0~20171227), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.7), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libsodium23 (>= 1.0.14), libssl3t64 (>= 3.0.0), libstdc++6 (>= 5.2), libzxcvbn0 (>= 0.20150103), libzxing3 (>= 2.2.1), zlib1g (>= 1:1.2.0), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.4), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Homepage: https://github.com/PerspicioOS/pvault
+Priority: optional
+Section: utils
+X-PStore-Name: PVault
+Filename: pool/main/p/pvault/pvault_0.1.3_amd64.deb
+Size: 752032
+SHA256: c8d7ba942af27b17b14a5c14dedd8fb12548dc943fd1bf5ea458ae0069f5fab5
+SHA1: bc8affee3e2a1bc1fa919a5502f09f3beaee7829
+MD5sum: 239736a0ec1391021c06f6f88a1ca475
+Description: senhas, códigos 2FA e notas seguras do Perspicio OS
+ Reúne um gerenciador de senhas, um autenticador (TOTP, HOTP e Steam) e notas
+ seguras. As senhas e os códigos ficam em dois cofres separados, no formato
+ KDBX 4 do KeePass e do KeePassXC, cifrados com AES-256 ou ChaCha20 e chave
+ derivada por Argon2id.
+ .
+ Importa de e exporta para KeePass, Bitwarden, Proton Pass, Firefox, Chrome,
+ Proton Authenticator, Google Authenticator, Aegis, 2FAS e Ente Auth.
+ .
+ Funciona sem internet: sem contas, sem nuvem, sem telemetria e sem serviços
+ em segundo plano.
+
 Package: pzip
 Version: 0.1.1
 Architecture: amd64
