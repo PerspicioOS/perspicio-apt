@@ -4,10 +4,11 @@ aee6c53bf694d1efd67637c34c44f21218c57425b7c561dfc773144d7196bb85  pool/main/p/pc
 5d2162c87ecfe94853e6a797111a0a480f98c79fc9e04e55214b074d290a57d8  pool/main/p/pemoji/pemoji_0.1.0_amd64.deb
 bd5218170039e3d1c9e1532edd344809ae1d27dcd5a8c07fce48cd0377f7b34f  pool/main/p/perspicio-archive-keyring/perspicio-archive-keyring_0.1.0_all.deb
 684b467561104d2ce3fa4a64b3540b2eeef4338c032bc7184ca7c92cd6379ab5  pool/main/p/perspicio-branding/perspicio-branding_0.1.1_all.deb
-01a28f836e968b80342f0726d5f7e651e0d0fbdd1fc633d3e3bb122cd227459c  pool/main/p/perspicio-core/perspicio-core_0.1.1_all.deb
-b7c20580a65787edb1daf3d3f2d04acee4593feda1825dd7e20ae997fa332b9d  pool/main/p/perspicio-core/perspicio-defaults_0.1.1_all.deb
-03793eb586c4faf01586bbaf2a1490f8381736192e5e6a88306cc1d7f6c74686  pool/main/p/perspicio-core/perspicio-desktop_0.1.1_all.deb
-bcb1bdd096199d3e773146badbf45688bf36af39041bfc3de75153048b6ce45d  pool/main/p/perspicio-core/perspicio-release_0.1.1_all.deb
+54f923f8910e22ab245ce47f52f5a6020129b1376188d64cda8b4e2322f6106f  pool/main/p/perspicio-core/perspicio-core_0.1.2_all.deb
+7f4c0568405b26303a4051e4e037eb9cba370674a78b929963228e29f7987de4  pool/main/p/perspicio-core/perspicio-defaults_0.1.2_all.deb
+ad8af28ee73d75bab8fff94c8958ebd8786af58cde3cab0836b1f94f3e52cb1e  pool/main/p/perspicio-core/perspicio-desktop_0.1.2_all.deb
+845dcaf0b2afb0f1d4366995f9d7c2e31a7f74a2eecb8f126cf3b6fa6c4bf2aa  pool/main/p/perspicio-core/perspicio-kwin-fix_0.1.2_all.deb
+15e6b8f3c8d6f06a3d0d1ed93fbfd1237522c223359f7fbee82386525b7ab744  pool/main/p/perspicio-core/perspicio-release_0.1.2_all.deb
 010d98189b24383d4ab39c03e9e3dd0df01ba15bb079058b22b21d3c123a4f9a  pool/main/p/perspicio-ui/perspicio-ui-gallery_0.1.4_amd64.deb
 071bf4cf96ac146283b342f665b21a9c90f276c6583646e919bbff4f1402ddc5  pool/main/p/perspicio-ui/qml6-module-perspicio-ui_0.1.4_amd64.deb
 053ee0b1c46d06816fde023f66094b7f1687d1b4b6793801e5b9bb37d808e72e  pool/main/p/pimage/pimage_0.1.4_amd64.deb

@@ -139,20 +139,20 @@ Description: identidade visual do Perspicio OS
  Sem serviços residentes; nenhum arquivo do Debian ou do KDE é substituído.
 
 Package: perspicio-core
-Version: 0.1.1
+Version: 0.1.2
 Architecture: all
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 25
-Depends: ca-certificates, perspicio-archive-keyring, perspicio-release (= 0.1.1), polkitd, shared-mime-info, xdg-user-dirs, xdg-utils
+Installed-Size: 26
+Depends: ca-certificates, perspicio-archive-keyring, perspicio-release (= 0.1.2), polkitd, shared-mime-info, xdg-user-dirs, xdg-utils
 Recommends: network-manager, udisks2, upower
 Homepage: https://github.com/PerspicioOS/perspicio-core
 Priority: optional
 Section: admin
-Filename: pool/main/p/perspicio-core/perspicio-core_0.1.1_all.deb
-Size: 5112
-SHA256: 01a28f836e968b80342f0726d5f7e651e0d0fbdd1fc633d3e3bb122cd227459c
-SHA1: fbbcaa8be352d65304b41ae991a00a941921bcb6
-MD5sum: 58d217b41840948ddf2226eb1f3b5da1
+Filename: pool/main/p/perspicio-core/perspicio-core_0.1.2_all.deb
+Size: 5724
+SHA256: 54f923f8910e22ab245ce47f52f5a6020129b1376188d64cda8b4e2322f6106f
+SHA1: 70082177ecc607cfde8b8920f655618bf6d1d681
+MD5sum: beb8510d5bcf1931053ed65e26011a4b
 Description: base de integração do Perspicio OS
  Dependências essenciais do Perspicio OS e integração com o APT: configura o
  repositório oficial assinado, quando ele ainda não está entre as fontes, e
@@ -162,20 +162,20 @@ Description: base de integração do Perspicio OS
 
 Package: perspicio-defaults
 Source: perspicio-core
-Version: 0.1.1
+Version: 0.1.2
 Architecture: all
 Maintainer: Perspicio OS <contato@perspicio.invalid>
 Installed-Size: 41
-Recommends: perspicio-core (= 0.1.1)
+Recommends: perspicio-core (= 0.1.2)
 Enhances: plasma-workspace
 Homepage: https://github.com/PerspicioOS/perspicio-core
 Priority: optional
 Section: admin
-Filename: pool/main/p/perspicio-core/perspicio-defaults_0.1.1_all.deb
-Size: 5936
-SHA256: b7c20580a65787edb1daf3d3f2d04acee4593feda1825dd7e20ae997fa332b9d
-SHA1: f5f3867dbc1403cc7c20e432f8b463aad052b6cb
-MD5sum: 5697fee63273dae74a0544a622fdc5d9
+Filename: pool/main/p/perspicio-core/perspicio-defaults_0.1.2_all.deb
+Size: 6224
+SHA256: 7f4c0568405b26303a4051e4e037eb9cba370674a78b929963228e29f7987de4
+SHA1: 7d14bf119a1622edf04304e53bd7f12d59e4ead8
+MD5sum: daabc36c7f4e95916e54e189ea203356
 Description: configurações padrão do Perspicio OS
  Aplicativos nativos como padrão para pastas, imagens, textos, mídia, PDF,
  arquivos compactados, terminal e teclas de atalho, além de padrões de
@@ -187,20 +187,20 @@ Description: configurações padrão do Perspicio OS
 
 Package: perspicio-desktop
 Source: perspicio-core
-Version: 0.1.1
+Version: 0.1.2
 Architecture: all
 Maintainer: Perspicio OS <contato@perspicio.invalid>
 Installed-Size: 9
-Depends: kscreen, kwin-wayland (>= 4:6.3), perspicio-core (= 0.1.1), perspicio-defaults (= 0.1.1), pipewire-audio, plasma-desktop (>= 4:6.3), plasma-nm, plasma-pa, plasma-workspace (>= 4:6.3), polkit-kde-agent-1, powerdevil, qml6-module-perspicio-ui (>= 0.1.1), qt6-wayland, sddm | x-display-manager, systemsettings, xdg-desktop-portal-kde, xwayland
+Depends: kscreen, kwin-wayland (>= 4:6.3), perspicio-core (= 0.1.2), perspicio-defaults (= 0.1.2), perspicio-kwin-fix (= 0.1.2), pipewire-audio, plasma-desktop (>= 4:6.3), plasma-nm, plasma-pa, plasma-workspace (>= 4:6.3), polkit-kde-agent-1, powerdevil, qml6-module-perspicio-ui (>= 0.1.1), qt6-wayland, sddm | x-display-manager, systemsettings, xdg-desktop-portal-kde, xwayland
 Recommends: fine (>= 0.1.5), pcalc (>= 0.1.0), pconfig (>= 0.1.1), pimage (>= 0.1.2), pmedia (>= 0.1.1), ppdf (>= 0.1.0), pshot (>= 0.1.0), pstore (>= 0.1.2), ptext (>= 0.1.1), pulse (>= 0.1.0), pzip (>= 0.1.0), vox (>= 0.1.1), bluedevil, breeze-gtk-theme, kde-config-gtk-style, kde-config-screenlocker, kde-config-sddm, kio-extras
 Homepage: https://github.com/PerspicioOS/perspicio-core
 Priority: optional
 Section: metapackages
-Filename: pool/main/p/perspicio-core/perspicio-desktop_0.1.1_all.deb
-Size: 2564
-SHA256: 03793eb586c4faf01586bbaf2a1490f8381736192e5e6a88306cc1d7f6c74686
-SHA1: a223956a005595d310727608764fc4b43f4b233b
-MD5sum: a7a0cac8e22f70881bf51a9fc25820a6
+Filename: pool/main/p/perspicio-core/perspicio-desktop_0.1.2_all.deb
+Size: 2868
+SHA256: ad8af28ee73d75bab8fff94c8958ebd8786af58cde3cab0836b1f94f3e52cb1e
+SHA1: 57b38f2c6a8439787c0f51535edb2d1cf72debcd
+MD5sum: 26d69f833f990051467bff05c5b92997
 Description: ambiente gráfico completo do Perspicio OS (metapacote)
  Instala o KDE Plasma em Wayland, a Perspicio UI e os aplicativos nativos:
  Fine, Vox, PImage, PText, PMedia, PPDF, PShot, PCalc, PZip, Pulse, PConfig e
@@ -209,20 +209,42 @@ Description: ambiente gráfico completo do Perspicio OS (metapacote)
  Os aplicativos são recomendados, e não obrigatórios: cada um pode ser
  removido sem desfazer o restante. Nenhum aplicativo do KDE é removido.
 
+Package: perspicio-kwin-fix
+Source: perspicio-core
+Version: 0.1.2
+Architecture: all
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 26
+Depends: kwin-data (>= 4:6.3.6)
+Homepage: https://github.com/PerspicioOS/perspicio-core
+Priority: optional
+Section: admin
+Filename: pool/main/p/perspicio-core/perspicio-kwin-fix_0.1.2_all.deb
+Size: 6252
+SHA256: 845dcaf0b2afb0f1d4366995f9d7c2e31a7f74a2eecb8f126cf3b6fa6c4bf2aa
+SHA1: 79c98123273589e353b4502d4788b475098fff4a
+MD5sum: d45bb3bea8e82b7e3263b1150ab725d4
+Description: correcao do desfoque na animacao do KWin (KDE 505478)
+ Aplica o backport oficial do KDE para o script de maximizacao do KWin
+ 6.3.6, somente se o arquivo original for reconhecido pelo hash.
+ .
+ Mantem os pacotes do Debian e devolve o arquivo original na remocao
+ ou quando chegar um script diferente em uma atualizacao do Debian.
+
 Package: perspicio-release
 Source: perspicio-core
-Version: 0.1.1
+Version: 0.1.2
 Architecture: all
 Maintainer: Perspicio OS <contato@perspicio.invalid>
 Installed-Size: 20
 Homepage: https://github.com/PerspicioOS/perspicio-core
 Priority: optional
 Section: admin
-Filename: pool/main/p/perspicio-core/perspicio-release_0.1.1_all.deb
-Size: 4332
-SHA256: bcb1bdd096199d3e773146badbf45688bf36af39041bfc3de75153048b6ce45d
-SHA1: 8af65c9c77b59d51397173ab5f7f5d1e9766dabc
-MD5sum: cfffaab544815356f6245b387495befb
+Filename: pool/main/p/perspicio-core/perspicio-release_0.1.2_all.deb
+Size: 4628
+SHA256: 15e6b8f3c8d6f06a3d0d1ed93fbfd1237522c223359f7fbee82386525b7ab744
+SHA1: b745287944317484232c4b4f51088e4d880190d6
+MD5sum: 057fe77961d6c7b62e67f934307d4d32
 Description: identificação e versão do Perspicio OS
  Traz a identificação do Perspicio OS (os-release) e o comando
  perspicio-identity, que a aplica em uma instalação dedicada.
