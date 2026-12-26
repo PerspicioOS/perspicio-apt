@@ -13,7 +13,7 @@ if [[ ! -f "$POLICY" || ! -r "$POLICY" || ! -s "$POLICY" ]]; then
     exit 1
 fi
 
-for required in fine vox pimage ptext pmedia ppdf pshot pcalc pzip pulse pconfig pstore pemoji perspicio-ui perspicio-core perspicio-branding; do
+for required in fine vox pimage ptext pmedia ppdf pshot pcalc pzip pulse pconfig pstore pemoji pvault perspicio-ui perspicio-core perspicio-branding; do
     if ! grep -Fxq "$required" "$POLICY"; then
         echo "ERRO: proveniencia obrigatoria ausente para $required" >&2
         exit 1
