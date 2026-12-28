@@ -1,18 +1,18 @@
 Package: fine
-Version: 0.1.6
+Version: 0.2.0
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 1051
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 11), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), libqt6svg6, udisks2, libarchive-tools
+Installed-Size: 1797
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 14), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.5~teste2), qml6-module-perspicio-ui (<< 0.2~), libqt6svg6, udisks2, libarchive-tools
 Recommends: breeze-icon-theme, zip, unzip, p7zip-full, xdg-utils
 Priority: optional
 Section: utils
 X-PStore-Name: Fine
-Filename: pool/main/f/fine/fine_0.1.6_amd64.deb
-Size: 285340
-SHA256: 405a91977be2db3349a5ef633c0f82f9f205aead67db829266ee44f2370caec1
-SHA1: 7dc929fb1b52124f55a2992259f34a33b478fee9
-MD5sum: b12a58ba488e4b357cb581110caa421c
+Filename: pool/main/f/fine/fine_0.2.0_amd64.deb
+Size: 511248
+SHA256: 49aadc45d842eb6c3b8a8db3bfaba5512c6f4bd1fccd5f54126901e1cf9befc3
+SHA1: 405fe5e3b947604740cf638f2fce67fdca62ade7
+MD5sum: ffd9f188fbe01cc339170992e7cfb7cb
 Description: Fine - gerenciador de arquivos simples e leve
  Gerenciador de arquivos do Perspicio OS, feito em C++ com Qt 6. Visual
  moderno com cantos arredondados e fundo translúcido, tema claro e escuro
