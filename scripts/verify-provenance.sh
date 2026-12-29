@@ -16,7 +16,7 @@ expected_tag="v$version"
 if [[ "$repo" == "perspicio-shell" && "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+~teste[0-9]+(\+ui[0-9]+)?$ ]]; then
     package="$(dpkg-deb -f "$file" Package)"
     case "$package" in
-        perspicio-shell|perspicio-sddm-theme) expected_tag="v${version//~/-}" ;;
+        perspicio-shell|perspicio-sddm-theme) expected_tag="v${version//\~/-}" ;;
         *) exit 1 ;;
     esac
 fi
