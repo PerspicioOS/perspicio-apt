@@ -449,10 +449,10 @@ Description: PShot - captura e edição rápida de tela do Perspicio OS
  Instalar o PShot não altera o Spectacle nem os atalhos existentes.
 
 Package: pstore
-Version: 0.1.6
+Version: 0.1.7
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 2521
+Installed-Size: 2526
 Depends: libappstream5 (>= 1.0.0), libc6 (>= 2.34), libflatpak0 (>= 1.14), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.36.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6sql6 (>= 6.7), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), appstream, packagekit, polkitd, squashfs-tools, libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Recommends: flatpak, apt-config-icons, apt-config-icons-large, breeze-icon-theme, polkit-kde-agent-1
 Suggests: libfuse2t64
@@ -460,11 +460,11 @@ Homepage: https://github.com/PerspicioOS/pstore
 Priority: optional
 Section: admin
 X-PStore-Name: PStore
-Filename: pool/main/p/pstore/pstore_0.1.6_amd64.deb
-Size: 682420
-SHA256: 5dfa292b375bcc3d8198bb59de372dd49cfc417133ff224256121fdc8364658d
-SHA1: db1481f32adc5f04da893f2cd944f0854aae846f
-MD5sum: a7168afbcabd7dbf8421fe9b5b566b69
+Filename: pool/main/p/pstore/pstore_0.1.7_amd64.deb
+Size: 683356
+SHA256: a6c223144b30b5c8cee8ab06ac1bbd4fb74c67cef22840d76130ae22531927d3
+SHA1: bb36bac8f5f9569a7185f20f9cb456bd8c19466b
+MD5sum: d786aacdd9b3eddf9f48952b10f59d31
 Description: loja de aplicativos do Perspicio OS
  Fast, minimalist and native app store for Perspicio OS.
  Your apps. Your choice.
