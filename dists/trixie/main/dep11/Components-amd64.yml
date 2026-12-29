@@ -1,11 +1,9 @@
 ---
-{
- "File": "DEP-11",
- "Version": "1.0",
- "Origin": "perspicio_os-trixie-main",
- "MediaBaseUrl": "https://perspicioos.github.io/perspicio-apt/media",
- "Time": "20261229T210643"
-}
+File: "DEP-11"
+Version: "1.0"
+Origin: "perspicio_os-trixie-main"
+MediaBaseUrl: "https://perspicioos.github.io/perspicio-apt/media"
+Time: "20261229T212443"
 ---
 {
  "Type": "desktop-application",
