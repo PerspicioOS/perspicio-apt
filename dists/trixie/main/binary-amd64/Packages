@@ -619,22 +619,22 @@ Description: Perspicio UI - biblioteca de interfaces do Perspicio OS (módulo QM
  Os aplicativos usam com "import Perspicio.UI". Sem rede, sem telemetria.
 
 Package: vox
-Version: 0.1.2
+Version: 0.1.3
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 970
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 11), libvterm0 (>= 0.3), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
+Installed-Size: 1087
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.7), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 11), libvterm0 (>= 0.3), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Recommends: fonts-hack | fonts-dejavu-core, breeze-icon-theme
 Provides: x-terminal-emulator
 Homepage: https://github.com/PerspicioOS/vox
 Priority: optional
 Section: x11
 X-PStore-Name: Vox
-Filename: pool/main/v/vox/vox_0.1.2_amd64.deb
-Size: 287156
-SHA256: 854943176e839f9071bbb5a12962cc3115b878f96595b14b0d72953503515d6d
-SHA1: 246e80c9bd95611795e83df5e88756917044e3f7
-MD5sum: 99b2662f12a7d6b5a6a808628fd4e061
+Filename: pool/main/v/vox/vox_0.1.3_amd64.deb
+Size: 323500
+SHA256: bd3108dbcc381da3211530c894f43403c327fb9a45a3f6415af457479af8a464
+SHA1: c7e04a31632e0eb95c1285b8b7aef6a14d44c27d
+MD5sum: 8680893eb28d63826c5354fff960ded8
 Description: Vox - terminal do Perspicio OS
  Emulador de terminal do Perspicio OS, feito em C++ com Qt 6. Funciona com
  os shells instalados (Bash, Zsh, Fish) e com programas de tela cheia como
