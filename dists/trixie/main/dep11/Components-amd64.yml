@@ -4,7 +4,7 @@
  "Version": "1.0",
  "Origin": "perspicio_os-trixie-main",
  "MediaBaseUrl": "https://perspicioos.github.io/perspicio-apt/media",
- "Time": "20261229T210153"
+ "Time": "20261229T210643"
 }
 ---
 {
@@ -1245,7 +1245,26 @@
   "C": "<p>Scout finds applications, files and folders from a floating search bar opened with Meta+Space, with the Liquid Glass look of Perspicio OS.</p><ul><li>Results as you type, ignoring accents and letter case</li><li>Opens everything with the default applications of the system</li><li>Uses the Baloo index when it is enabled</li><li>No telemetry, no history, works offline</li></ul>",
   "pt-BR": "<p>O Scout encontra aplicativos, arquivos e pastas numa barra flutuante aberta com Meta+Espaço, com o visual Liquid Glass do Perspicio OS.</p><ul><li>Resultados enquanto se digita, sem diferenciar acentos nem maiúsculas</li><li>Abre tudo nos programas padrão do sistema</li><li>Usa o índice do Baloo quando ele está ativo</li><li>Sem telemetria, sem histórico, funciona sem internet</li></ul>"
  },
- "ProjectLicense": "MIT"
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/scout/1-arquivos.png",
+    "width": 1040,
+    "height": 640
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/scout/2-aplicativos-escuro.png",
+    "width": 1040,
+    "height": 640
+   },
+   "thumbnails": []
+  }
+ ]
 }
 ---
 {

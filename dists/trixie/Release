@@ -2,13 +2,13 @@ Origin: Perspicio OS
 Label: Perspicio OS
 Suite: alpha
 Codename: trixie
-Date: Tue, 29 Dec 2026 21:01:53 UTC
+Date: Tue, 29 Dec 2026 21:06:43 UTC
 Architectures: amd64
 Components: main
 Description: Official Perspicio OS package repository
 MD5Sum:
- b2d01fde2525a751ab5a27c6359c2e0c 31039 main/dep11/Components-amd64.yml
- 0f1b1c1e393753ed6fb26176c0981561 7236 main/dep11/Components-amd64.yml.gz
+ 6918cd096da016f343e8f6c67dbf82bf 31370 main/dep11/Components-amd64.yml
+ 75ef33fed0445cad91c848491ff61870 7262 main/dep11/Components-amd64.yml.gz
  bd481f606bc8ecc8415ea087b185d493 112640 main/dep11/icons-128x128.tar
  3fa46bb39286c5850de2bde1bf4497be 94739 main/dep11/icons-128x128.tar.gz
  d7d46980cc3d56b197efb7ab990177e8 51200 main/dep11/icons-48x48.tar
@@ -19,8 +19,8 @@ MD5Sum:
  f16ead1b1f3534eb3a914cfe9049ab60 11333 main/binary-amd64/Packages.gz
  a211d9a75aaa5ca31b62e39a873cac20 146 main/binary-amd64/Release
 SHA1:
- 0f9f54163fe695783a9d4c48ac3da1daee415c64 31039 main/dep11/Components-amd64.yml
- c6a9e10f0498d9362e0e9654d1199e7876d4525d 7236 main/dep11/Components-amd64.yml.gz
+ 7971c03d57bddd40e2bd31b45a7989adc8cee648 31370 main/dep11/Components-amd64.yml
+ bdb4df67e6af03cedcb616105da9ed091fd37dea 7262 main/dep11/Components-amd64.yml.gz
  221b29e5187a1c2bd0fda92b593173feff3824f2 112640 main/dep11/icons-128x128.tar
  2431380f0b80d67a3d26641d0cd454770b9b362b 94739 main/dep11/icons-128x128.tar.gz
  97a456c081edbef3deb4943d0ba086f6a59a7e61 51200 main/dep11/icons-48x48.tar
@@ -31,8 +31,8 @@ SHA1:
  fbc7d3201cf2552212d4db486ab3d2dd75fc173f 11333 main/binary-amd64/Packages.gz
  078c53f41bd61a8d9e3ec78b739583f97f0c29b8 146 main/binary-amd64/Release
 SHA256:
- c2870e9cff881e0135b2a07f4e75ce5f362d85f804e659293a570946703d7eda 31039 main/dep11/Components-amd64.yml
- 9b49ad375878bc80ca45eff4115f3b24ae607e6971c7c03aeab2452f5a5be9ab 7236 main/dep11/Components-amd64.yml.gz
+ 64704aeb8e57c71c5215ffc6fe91981f54153c27ed4ae0ef4716351745bc8917 31370 main/dep11/Components-amd64.yml
+ b211a242e8e1d90bae3810274da94ba9a7c3b77d0daaafeafd6cee1e1a25fd57 7262 main/dep11/Components-amd64.yml.gz
  2aca7c1e7ff8fa4ebe27bfad8c2f26937e3a94f4b2df92e5414b7a18af6379e8 112640 main/dep11/icons-128x128.tar
  00425f4005cf48a9230094ad64fcb0fdeec89b5506d65bbbd19466d251cef1d3 94739 main/dep11/icons-128x128.tar.gz
  450ab231128425fa1ae654d1e2f5da07d578941117313db98ebeaf11fd4086c2 51200 main/dep11/icons-48x48.tar
