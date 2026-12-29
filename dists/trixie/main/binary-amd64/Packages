@@ -1,18 +1,18 @@
 Package: fine
-Version: 0.2.0
+Version: 0.2.1
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 1797
+Installed-Size: 1801
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 14), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.5~teste2), qml6-module-perspicio-ui (<< 0.2~), libqt6svg6, udisks2, libarchive-tools
 Recommends: breeze-icon-theme, zip, unzip, p7zip-full, xdg-utils
 Priority: optional
 Section: utils
 X-PStore-Name: Fine
-Filename: pool/main/f/fine/fine_0.2.0_amd64.deb
-Size: 511248
-SHA256: 49aadc45d842eb6c3b8a8db3bfaba5512c6f4bd1fccd5f54126901e1cf9befc3
-SHA1: 405fe5e3b947604740cf638f2fce67fdca62ade7
-MD5sum: ffd9f188fbe01cc339170992e7cfb7cb
+Filename: pool/main/f/fine/fine_0.2.1_amd64.deb
+Size: 512088
+SHA256: 1cea5cbfc85532f00bdfa9ed5f8ca461dc679da5a08545cf76a4e405e3bf1378
+SHA1: ddb5cabc621b4e700fddf4fc3c07eb7ee59dcfb3
+MD5sum: 15391e77924ec06453b1597acee7f924
 Description: Fine - gerenciador de arquivos simples e leve
  Gerenciador de arquivos do Perspicio OS, feito em C++ com Qt 6. Visual
  moderno com cantos arredondados e fundo translúcido, tema claro e escuro
@@ -319,24 +319,24 @@ Description: Perspicio UI Gallery - vitrine dos componentes do Perspicio UI
  Perspicio OS e não é necessário para usar nenhum aplicativo.
 
 Package: pimage
-Version: 0.1.4
+Version: 0.1.5
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 602
+Installed-Size: 606
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libqt6widgets6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qt-labs-folderlistmodel, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-image-formats-plugins, qt6-svg-plugins
 Recommends: xdg-utils
 Conflicts: iris (<< 0.1.2~)
 Replaces: iris (<< 0.1.2~)
-Provides: iris (= 0.1.4)
+Provides: iris (= 0.1.5)
 Homepage: https://github.com/PerspicioOS/pimage
 Priority: optional
 Section: graphics
 X-PStore-Name: PImage
-Filename: pool/main/p/pimage/pimage_0.1.4_amd64.deb
-Size: 168252
-SHA256: 053ee0b1c46d06816fde023f66094b7f1687d1b4b6793801e5b9bb37d808e72e
-SHA1: 7b4825182e71a59b0214569e480794da19349881
-MD5sum: db7128d8fe6006860c89b9f44ccea9af
+Filename: pool/main/p/pimage/pimage_0.1.5_amd64.deb
+Size: 169012
+SHA256: 61268445a0e0dae0d2c4b2a9a340ddf7bcdf1c1b523112df692cf2adf76a38d8
+SHA1: bcd77d63066593aeb20870e6f686e1473dd73adf
+MD5sum: 8f29982660318fcd3467a999d40996bf
 Description: PImage - visualizador de imagens simples e leve
  Visualizador de imagens do Perspicio OS, feito em C++ com Qt 6. Abre JPEG,
  PNG, WebP, BMP, GIF animado, TIFF e SVG, com zoom, rotação sem alterar o
@@ -515,21 +515,21 @@ Description: PText - editor de texto do Perspicio OS
  Substitui o Textus (nome antigo deste aplicativo) e aproveita os dados dele.
 
 Package: pulse
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 866
+Installed-Size: 869
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 11), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Recommends: pci.ids
 Homepage: https://github.com/PerspicioOS/pulse
 Priority: optional
 Section: utils
 X-PStore-Name: Pulse
-Filename: pool/main/p/pulse/pulse_0.1.1_amd64.deb
-Size: 247916
-SHA256: e756456f1c7e6a2fa994f9f207d214d488124c895f2a0eeaac176a741258d08c
-SHA1: bea0a34006e0b0fb67856c2e29cc16f87506243e
-MD5sum: 243d7c4b3bc385379c6682d9b9594a80
+Filename: pool/main/p/pulse/pulse_0.1.2_amd64.deb
+Size: 248948
+SHA256: 1b69f348602a7ca2f07154333cd26914d6f88e2254dcc60f72e0074596602d2f
+SHA1: 5baebec159736e178a94ccae7b7803739122121b
+MD5sum: ec198d5de0698757aaab65ee64a0125d
 Description: monitor de sistema leve do Perspicio OS
  Mostra o uso de CPU, memória, disco, rede, placa de vídeo e temperaturas,
  os discos e partições, os dados do computador e a lista de processos, que

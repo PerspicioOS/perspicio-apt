@@ -4,7 +4,7 @@
  "Version": "1.0",
  "Origin": "perspicio_os-trixie-main",
  "MediaBaseUrl": "https://perspicioos.github.io/perspicio-apt/media",
- "Time": "20261229T163211"
+ "Time": "20261229T165945"
 }
 ---
 {
@@ -15,7 +15,7 @@
   "C": "Fine"
  },
  "Summary": {
-  "C": "Simple and light file manager",
+  "C": "Simple and light file manager for Perspicio OS",
   "pt-BR": "Gerenciador de arquivos simples e leve do Perspicio OS"
  },
  "Developer": {
@@ -64,7 +64,31 @@
    "arquivos",
    "pastas"
   ]
- }
+ },
+ "Description": {
+  "C": "<p>Fine is the file manager of Perspicio OS, focused on simplicity, responsiveness and privacy.</p><ul><li>Independent tabs and search in the current folder</li><li>Copy and move by dragging, with a choice when names conflict</li><li>Trash, compressed files and image thumbnails</li><li>External drives: mount and safely remove</li><li>No telemetry and no background services</li></ul>",
+  "pt-BR": "<p>O Fine é o gerenciador de arquivos do Perspicio OS, com foco em simplicidade, rapidez e privacidade.</p><ul><li>Abas independentes e pesquisa na pasta atual</li><li>Copiar e mover arrastando, com escolha quando os nomes se repetem</li><li>Lixeira, arquivos compactados e miniaturas de imagens</li><li>Unidades externas: montar e remover com segurança</li><li>Sem telemetria e sem serviços em segundo plano</li></ul>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/fine/1-imagens.png",
+    "width": 1040,
+    "height": 660
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/fine/2-abas-escuro.png",
+    "width": 1040,
+    "height": 660
+   },
+   "thumbnails": []
+  }
+ ]
 }
 ---
 {
@@ -311,7 +335,26 @@
  "Description": {
   "C": "<p>Search, browse and copy emojis with local favorites and optional recent history.</p>"
  },
- "ProjectLicense": "MIT"
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pemoji/1-todos.png",
+    "width": 540,
+    "height": 490
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/pemoji/2-pesquisa-escuro.png",
+    "width": 540,
+    "height": 490
+   },
+   "thumbnails": []
+  }
+ ]
 }
 ---
 {
@@ -322,7 +365,7 @@
   "C": "PImage"
  },
  "Summary": {
-  "C": "Simple and light image viewer",
+  "C": "Simple and light image viewer for Perspicio OS",
   "pt-BR": "Visualizador de imagens simples e leve do Perspicio OS"
  },
  "Developer": {
@@ -376,7 +419,31 @@
    "fotografia",
    "visualizador"
   ]
- }
+ },
+ "Description": {
+  "C": "<p>PImage opens your pictures quickly and stays out of the way. Zoom and rotation never change the file.</p><ul><li>JPEG, PNG, WebP, BMP, animated GIF, TIFF and SVG</li><li>Browse the whole folder with the arrow keys</li><li>Zoom with the wheel or the touchpad, and rotation</li><li>Full screen and slide show</li><li>Information panel with size, dates and EXIF data</li></ul>",
+  "pt-BR": "<p>O PImage abre suas imagens com rapidez e sem distrações. Zoom e rotação não alteram o arquivo.</p><ul><li>JPEG, PNG, WebP, BMP, GIF animado, TIFF e SVG</li><li>Navegação por toda a pasta com as setas do teclado</li><li>Zoom pela roda do mouse ou pelo touchpad, e rotação</li><li>Tela cheia e apresentação de slides</li><li>Painel de informações com tamanho, datas e dados EXIF</li></ul>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pimage/1-imagem.png",
+    "width": 1040,
+    "height": 700
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/pimage/2-informacoes.png",
+    "width": 1040,
+    "height": 700
+   },
+   "thumbnails": []
+  }
+ ]
 }
 ---
 {
@@ -908,6 +975,11 @@
    "rede"
   ]
  },
+ "Description": {
+  "C": "<p>Pulse shows what your computer is doing while using as little of it as possible.</p><ul><li>Overview of processor, memory, disk and network</li><li>Processes with search, sorting and grouping by application</li><li>Ends your own processes, always with confirmation</li><li>Performance, storage and system information</li><li>No telemetry and no internet access</li></ul>",
+  "pt-BR": "<p>O Pulse mostra o que o computador está fazendo e gasta o mínimo para isso.</p><ul><li>Visão geral de processador, memória, disco e rede</li><li>Processos com pesquisa, ordenação e agrupamento por aplicativo</li><li>Encerra os seus processos, sempre com confirmação</li><li>Desempenho, armazenamento e informações do sistema</li><li>Sem telemetria e sem acesso à internet</li></ul>"
+ },
+ "ProjectLicense": "MIT",
  "Screenshots": [
   {
    "source-image": {
