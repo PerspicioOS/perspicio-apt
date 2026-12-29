@@ -9,6 +9,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dists/trixie"
 INDEX = "main/binary-amd64/Packages"
+DEP11 = "main/dep11"
+DEP11_FILES = {
+    f"{DEP11}/{name}{suffix}"
+    for name in ("Components-amd64.yml", "icons-48x48.tar", "icons-64x64.tar", "icons-128x128.tar")
+    for suffix in ("", ".gz")
+}
 
 
 def require(condition, message):
@@ -99,6 +105,28 @@ def main():
         INDEX + ".gz",
         "main/binary-amd64/Release"
     }
+
+    # Catálogo AppStream: ou está completo e assinado no Release, ou não existe
+    if (DIST / DEP11).exists():
+        expected |= DEP11_FILES
+
+        present = {
+            p.relative_to(DIST).as_posix()
+            for p in (DIST / DEP11).rglob("*")
+        }
+
+        require(
+            present == DEP11_FILES,
+            "Arquivos inesperados no catalogo AppStream"
+        )
+
+        for name in DEP11_FILES:
+            if name.endswith(".gz"):
+                require(
+                    gzip.decompress(safe_file(DIST, name).read_bytes())
+                    == safe_file(DIST, name[:-3]).read_bytes(),
+                    f"Conteudo divergente: {name}"
+                )
 
     require(
         verified == expected,

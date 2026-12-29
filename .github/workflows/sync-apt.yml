@@ -39,7 +39,7 @@ jobs:
           bash scripts/release-manifest.sh > "$RUNNER_TEMP/releases.tsv"
           test -s "$RUNNER_TEMP/releases.tsv"
 
-          git ls-files -z conf/ scripts/ .github/workflows/ perspicio-archive-keyring.gpg ':!conf/releases.tsv' ':!conf/config.sha256' ':!conf/pool.sha256' |
+          git ls-files -z conf/ scripts/ media/ .github/workflows/ perspicio-archive-keyring.gpg ':!conf/releases.tsv' ':!conf/config.sha256' ':!conf/pool.sha256' |
             xargs -0 sha256sum |
             sha256sum > "$RUNNER_TEMP/config.sha256"
 
@@ -79,7 +79,7 @@ jobs:
         if: steps.detect.outputs.rebuild == 'true'
         run: |
           sudo apt-get update
-          sudo apt-get install -y reprepro gnupg
+          sudo apt-get install -y reprepro gnupg librsvg2-bin
           gh --version
           gh attestation verify --help > /dev/null
 
@@ -123,6 +123,10 @@ jobs:
           diff -u conf/native.override "$RUNNER_TEMP/native.exported"
           reprepro -b . check trixie
           reprepro -b . list trixie
+
+          # Catálogo AppStream (ícones, descrições e capturas); entra no Release antes da assinatura
+          python3 scripts/appstream-catalog.py
+          python3 scripts/verify-metadata.py
 
       - name: Update package pool inventory
         if: steps.detect.outputs.rebuild == 'true'
@@ -198,7 +202,7 @@ jobs:
         if: steps.detect.outputs.publish == 'true'
         run: |
           mkdir -p public
-          cp -a dists pool public/
+          cp -a dists pool media public/
           cp perspicio-archive-keyring.gpg public/
           touch public/.nojekyll
 
