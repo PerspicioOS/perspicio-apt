@@ -235,8 +235,13 @@ def main():
         if orphans := {p.name for p in MEDIA.iterdir()} - known:
             raise ValueError(f"Capturas sem pacote: {', '.join(sorted(orphans))}")
 
-    outputs = {"Components-amd64.yml": "".join(
-        "---\n" + json.dumps(d, ensure_ascii=False, indent=1) + "\n" for d in documents).encode()}
+    # O appstreamcli procura uma linha começada por "Origin:" e, sem ela, não extrai os ícones.
+    # Por isso o cabeçalho é YAML comum, uma chave por linha.
+    header = "".join(f"{key}: {json.dumps(value)}\n" for key, value in documents[0].items())
+    outputs = {"Components-amd64.yml": ("---\n" + header + "".join(
+        "---\n" + json.dumps(d, ensure_ascii=False, indent=1) + "\n" for d in documents[1:])).encode()}
+    if f"\nOrigin: {json.dumps(ORIGIN)}\n".encode() not in outputs["Components-amd64.yml"]:
+        raise ValueError("Cabeçalho do catálogo sem a linha Origin")
     for size in SIZES:
         outputs[f"icons-{size}x{size}.tar"] = icon_tar(icons[size])
     folder = DIST / DEP11
