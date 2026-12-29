@@ -4,7 +4,7 @@
  "Version": "1.0",
  "Origin": "perspicio_os-trixie-main",
  "MediaBaseUrl": "https://perspicioos.github.io/perspicio-apt/media",
- "Time": "20261229T165945"
+ "Time": "20261229T210153"
 }
 ---
 {
@@ -1176,6 +1176,76 @@
    "thumbnails": []
   }
  ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.scout",
+ "Package": "scout",
+ "Name": {
+  "C": "Scout"
+ },
+ "Summary": {
+  "C": "Universal search for Perspicio OS",
+  "pt-BR": "Busca universal do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/scout"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "scout.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "scout",
+  "cached": [
+   {
+    "name": "scout_scout.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "scout_scout.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "scout_scout.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Utility"
+ ],
+ "Keywords": {
+  "C": [
+   "search",
+   "find",
+   "files",
+   "folders",
+   "launcher",
+   "busca",
+   "buscar",
+   "pesquisa",
+   "procurar",
+   "arquivos",
+   "pastas"
+  ]
+ },
+ "Description": {
+  "C": "<p>Scout finds applications, files and folders from a floating search bar opened with Meta+Space, with the Liquid Glass look of Perspicio OS.</p><ul><li>Results as you type, ignoring accents and letter case</li><li>Opens everything with the default applications of the system</li><li>Uses the Baloo index when it is enabled</li><li>No telemetry, no history, works offline</li></ul>",
+  "pt-BR": "<p>O Scout encontra aplicativos, arquivos e pastas numa barra flutuante aberta com Meta+Espaço, com o visual Liquid Glass do Perspicio OS.</p><ul><li>Resultados enquanto se digita, sem diferenciar acentos nem maiúsculas</li><li>Abre tudo nos programas padrão do sistema</li><li>Usa o índice do Baloo quando ele está ativo</li><li>Sem telemetria, sem histórico, funciona sem internet</li></ul>"
+ },
+ "ProjectLicense": "MIT"
 }
 ---
 {
