@@ -253,7 +253,7 @@ Description: identificação e versão do Perspicio OS
  para desenvolvimento continua sendo Debian.
 
 Package: perspicio-sddm-theme
-Version: 0.1.0~teste2
+Version: 0.1.0
 Architecture: all
 Maintainer: Perspicio OS <contato@perspicio.invalid>
 Installed-Size: 72
@@ -261,11 +261,11 @@ Depends: sddm (>= 0.21), qml6-module-qtquick, qml6-module-qtquick-controls, qml6
 Recommends: perspicio-branding
 Priority: optional
 Section: x11
-Filename: pool/main/p/perspicio-sddm-theme/perspicio-sddm-theme_0.1.0~teste2_all.deb
-Size: 7144
-SHA256: 3507568c5bd01b2727167b68e656b473fbdcccf7fc8f83509ae18f5c01d5228f
-SHA1: a783ed36470d7f08b9c44cc7fed7a842510597b8
-MD5sum: 2205e9f07a80abb0036c47c632339757
+Filename: pool/main/p/perspicio-sddm-theme/perspicio-sddm-theme_0.1.0_all.deb
+Size: 7132
+SHA256: 2dcf8e5c458904956c2e6078adbccd0dfd86ae862164e4455d85f1cacca1e337
+SHA1: a5da27cf84892ab3202bda8f0ae06e468f5c4392
+MD5sum: 6319d65a5fbf56f884d3619a9e89bec4
 Description: tema opcional de login Qt6 do Perspicio OS
  Tema visual do SDDM com painel central e seletor de sessao discreto.
  Usa exclusivamente a autenticacao e acoes nativas do SDDM.
