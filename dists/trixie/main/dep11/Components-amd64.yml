@@ -1,0 +1,1196 @@
+---
+{
+ "File": "DEP-11",
+ "Version": "1.0",
+ "Origin": "perspicio_os-trixie-main",
+ "MediaBaseUrl": "https://perspicioos.github.io/perspicio-apt/media",
+ "Time": "20261229T163211"
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.fine",
+ "Package": "fine",
+ "Name": {
+  "C": "Fine"
+ },
+ "Summary": {
+  "C": "Simple and light file manager",
+  "pt-BR": "Gerenciador de arquivos simples e leve do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/fine"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "fine.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "fine",
+  "cached": [
+   {
+    "name": "fine_fine.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "fine_fine.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "fine_fine.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "System",
+  "FileTools",
+  "FileManager"
+ ],
+ "Keywords": {
+  "C": [
+   "files",
+   "folders",
+   "arquivos",
+   "pastas"
+  ]
+ }
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pcalc",
+ "Package": "pcalc",
+ "Name": {
+  "C": "PCalc"
+ },
+ "Summary": {
+  "C": "Compact, fast and minimalist calculator for Perspicio OS",
+  "pt-BR": "Calculadora compacta, rápida e minimalista do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pcalc"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pcalc.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pcalc",
+  "cached": [
+   {
+    "name": "pcalc_pcalc.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pcalc_pcalc.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pcalc_pcalc.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Utility",
+  "Calculator"
+ ],
+ "Keywords": {
+  "C": [
+   "calculator",
+   "math",
+   "scientific",
+   "converter",
+   "units",
+   "calculadora",
+   "conta",
+   "matemática",
+   "científica",
+   "conversor",
+   "unidades"
+  ]
+ },
+ "Description": {
+  "C": "<p>PCalc is the calculator of Perspicio OS: small, quick to open and precise, with the Liquid Glass look of the system.</p><ul><li>Basic, scientific and unit converter modes</li><li>Decimal arithmetic: 0.1 + 0.2 is exactly 0.3</li><li>Local history that can be copied, reused and cleared</li><li>No telemetry, no tracking, works offline</li></ul>",
+  "pt-BR": "<p>A PCalc é a calculadora do Perspicio OS: pequena, rápida para abrir e precisa, com o visual Liquid Glass do sistema.</p><ul><li>Modos básico, científico e conversor de unidades</li><li>Contas em decimal: 0,1 + 0,2 dá exatamente 0,3</li><li>Histórico local, para copiar, reutilizar e limpar</li><li>Sem telemetria, sem rastreamento, funciona sem internet</li></ul>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pcalc/1-basica.png",
+    "width": 420,
+    "height": 560
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/pcalc/2-cientifica.png",
+    "width": 720,
+    "height": 560
+   },
+   "thumbnails": []
+  },
+  {
+   "source-image": {
+    "url": "screenshots/pcalc/3-conversor.png",
+    "width": 420,
+    "height": 620
+   },
+   "thumbnails": []
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pconfig",
+ "Package": "pconfig",
+ "Name": {
+  "C": "Settings",
+  "de": "Einstellungen",
+  "es": "Configuración",
+  "fr": "Paramètres",
+  "it": "Impostazioni",
+  "pt": "Configurações",
+  "pt-BR": "Configurações"
+ },
+ "Summary": {
+  "C": "Settings, maintenance and updates for Perspicio OS",
+  "pt-BR": "Configurações, manutenção e atualizações do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pconfig"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pconfig.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pconfig",
+  "cached": [
+   {
+    "name": "pconfig_pconfig.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pconfig_pconfig.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pconfig_pconfig.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Settings",
+  "System"
+ ],
+ "Keywords": {
+  "C": [
+   "pconfig",
+   "settings",
+   "preferences",
+   "control panel",
+   "updates",
+   "wifi",
+   "bluetooth",
+   "sound",
+   "display",
+   "painel de controle",
+   "preferências",
+   "atualizações",
+   "ajustes",
+   "rede",
+   "som",
+   "tela"
+  ]
+ },
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pconfig/1-aparencia.png",
+    "width": 1000,
+    "height": 680
+   },
+   "thumbnails": [],
+   "default": true
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pemoji",
+ "Package": "pemoji",
+ "Name": {
+  "C": "PEmoji"
+ },
+ "Summary": {
+  "C": "Local emoji picker",
+  "pt-BR": "Seletor local de emojis"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pemoji"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pemoji.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pemoji",
+  "cached": [
+   {
+    "name": "pemoji_pemoji.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pemoji_pemoji.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pemoji_pemoji.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Utility"
+ ],
+ "Keywords": {
+  "C": [
+   "emoji",
+   "symbol",
+   "clipboard"
+  ]
+ },
+ "Description": {
+  "C": "<p>Search, browse and copy emojis with local favorites and optional recent history.</p>"
+ },
+ "ProjectLicense": "MIT"
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pimage",
+ "Package": "pimage",
+ "Name": {
+  "C": "PImage"
+ },
+ "Summary": {
+  "C": "Simple and light image viewer",
+  "pt-BR": "Visualizador de imagens simples e leve do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pimage"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pimage.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pimage",
+  "cached": [
+   {
+    "name": "pimage_pimage.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pimage_pimage.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pimage_pimage.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Graphics",
+  "Viewer",
+  "2DGraphics",
+  "RasterGraphics"
+ ],
+ "Keywords": {
+  "C": [
+   "image",
+   "picture",
+   "photo",
+   "viewer",
+   "imagem",
+   "foto",
+   "fotografia",
+   "visualizador"
+  ]
+ }
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pmedia",
+ "Package": "pmedia",
+ "Name": {
+  "C": "PMedia"
+ },
+ "Summary": {
+  "C": "Native, lightweight and minimalist universal media player for Perspicio OS",
+  "pt-BR": "Reprodutor de mídia nativo, leve e minimalista do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pmedia"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pmedia.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pmedia",
+  "cached": [
+   {
+    "name": "pmedia_pmedia.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pmedia_pmedia.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pmedia_pmedia.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "AudioVideo",
+  "Audio",
+  "Video",
+  "Player",
+  "Qt"
+ ],
+ "Keywords": {
+  "C": [
+   "music",
+   "video",
+   "movie",
+   "player",
+   "audio",
+   "mp3",
+   "flac",
+   "mkv",
+   "mp4",
+   "playlist",
+   "música",
+   "vídeo",
+   "filme",
+   "reprodutor",
+   "áudio",
+   "audiolivro",
+   "podcast",
+   "série",
+   "lista"
+  ]
+ },
+ "Description": {
+  "C": "<p>PMedia — Listen. Watch. Experience. One application for music, recordings, podcasts, audiobooks, videos and movies stored on your computer.</p><ul><li>Local music library with artists, albums, genres, folders, favorites and playlists (M3U, M3U8, PLS)</li><li>Interface that adapts by itself to audio and video, even inside the same queue</li><li>Gapless playback, ReplayGain, optional 10-band equalizer and mini player</li><li>Subtitles (SRT, ASS, SSA, VTT, embedded), audio tracks, chapters, resume where you stopped</li><li>Hardware video decoding (VA-API) with software fallback</li><li>MPRIS integration: media keys and the KDE Plasma media widget</li></ul><p>No ads, no tracking, no accounts, no cloud. Works fully offline and never changes your files.</p>",
+  "pt-BR": "<p>PMedia — Listen. Watch. Experience. Um só aplicativo para músicas, gravações, podcasts, audiolivros, vídeos e filmes guardados no computador.</p>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pmedia/1-tocando-agora.png",
+    "width": 1040,
+    "height": 680
+   },
+   "thumbnails": [],
+   "default": true
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.ppdf",
+ "Package": "ppdf",
+ "Name": {
+  "C": "PPDF"
+ },
+ "Summary": {
+  "C": "Native, lightweight and minimalist PDF viewer for Perspicio OS",
+  "pt-BR": "Visualizador de PDF nativo, leve e minimalista do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/ppdf"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "ppdf.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "ppdf",
+  "cached": [
+   {
+    "name": "ppdf_ppdf.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "ppdf_ppdf.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "ppdf_ppdf.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Office",
+  "Viewer"
+ ],
+ "Keywords": {
+  "C": [
+   "pdf",
+   "document",
+   "viewer",
+   "reader",
+   "print",
+   "documento",
+   "visualizador",
+   "leitor",
+   "imprimir"
+  ]
+ },
+ "Description": {
+  "C": "<p>PPDF is the PDF viewer of Perspicio OS: it opens fast, keeps the document in the spotlight and stays light even with long or scanned documents. It has the Liquid Glass look of Perspicio OS.</p><ul><li>Tabs, thumbnails, table of contents, search, text selection and copy</li><li>Zoom, fit to width or page, rotation, full screen and printing</li><li>Password-protected documents; resumes at the last page read</li><li>Never runs JavaScript from documents; asks before opening links</li><li>No telemetry, no tracking, works offline</li></ul>",
+  "pt-BR": "<p>O PPDF é o visualizador de PDF do Perspicio OS: abre rápido, deixa o documento em destaque e continua leve mesmo com documentos extensos ou digitalizados. Tem o visual Liquid Glass do Perspicio OS.</p><ul><li>Abas, miniaturas, sumário, pesquisa, seleção e cópia de texto</li><li>Zoom, ajustar à largura ou à página, rotação, tela cheia e impressão</li><li>Documentos protegidos por senha; continua da última página lida</li><li>Nunca executa JavaScript dos documentos; pergunta antes de abrir links</li><li>Sem telemetria, sem rastreamento, funciona sem internet</li></ul>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/ppdf/1-miniaturas.png",
+    "width": 1100,
+    "height": 760
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/ppdf/2-sumario.png",
+    "width": 1100,
+    "height": 760
+   },
+   "thumbnails": []
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pshot",
+ "Package": "pshot",
+ "Name": {
+  "C": "PShot"
+ },
+ "Summary": {
+  "C": "Quick screen capture and editing for Perspicio OS",
+  "pt-BR": "Captura e edição rápida de tela do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pshot"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pshot.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pshot",
+  "cached": [
+   {
+    "name": "pshot_pshot.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pshot_pshot.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pshot_pshot.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Utility",
+  "Graphics"
+ ],
+ "Keywords": {
+  "C": [
+   "screenshot",
+   "capture",
+   "print",
+   "screen",
+   "captura",
+   "tela",
+   "print screen",
+   "imprimir tela",
+   "recorte"
+  ]
+ },
+ "Description": {
+  "C": "<p>PShot freezes the screen, lets you adjust the selection and copy or save it in one click. A small set of editing tools covers arrows, shapes, text, highlighter, pixelation and opaque redaction.</p><ul><li>No telemetry, no network access, works offline</li><li>Never stores captures unless you save them</li></ul>",
+  "pt-BR": "<p>O PShot congela a tela, permite ajustar a seleção e copiar ou salvar com um clique. Ferramentas simples de edição: setas, formas, texto, marca-texto, pixelização e ocultação opaca.</p><ul><li>Sem telemetria, sem rede, funciona sem internet</li><li>Nunca guarda capturas sem você salvar</li></ul>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pshot/1-edicao.png",
+    "width": 1366,
+    "height": 768
+   },
+   "thumbnails": [],
+   "default": true
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pstore",
+ "Package": "pstore",
+ "Name": {
+  "C": "PStore"
+ },
+ "Summary": {
+  "C": "Fast and minimalist app store for Perspicio OS",
+  "pt-BR": "Loja de aplicativos rápida e minimalista do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pstore"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pstore.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pstore",
+  "cached": [
+   {
+    "name": "pstore_pstore.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pstore_pstore.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pstore_pstore.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "System",
+  "PackageManager",
+  "Qt"
+ ],
+ "Keywords": {
+  "C": [
+   "store",
+   "software",
+   "install",
+   "update",
+   "package",
+   "flatpak",
+   "deb",
+   "appimage",
+   "loja",
+   "programas",
+   "aplicativos",
+   "instalar",
+   "atualizar",
+   "remover",
+   "pacotes"
+  ]
+ },
+ "Description": {
+  "C": "<p>PStore — Your apps. Your choice. Each application appears only once, with the available formats (DEB and Flatpak) right below its name.</p><ul><li>Search, install, remove and update DEB and Flatpak applications</li><li>Everything that will change is shown before you confirm</li><li>Local AppImage management, with menu integration</li></ul><p>No ads, no tracking, no accounts.</p>",
+  "pt-BR": "<p>PStore — Your apps. Your choice. Cada aplicativo aparece uma única vez, com os formatos disponíveis (DEB e Flatpak) logo abaixo do nome.</p>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pstore/1-inicio.png",
+    "width": 1040,
+    "height": 680
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/pstore/2-detalhes.png",
+    "width": 1040,
+    "height": 680
+   },
+   "thumbnails": []
+  },
+  {
+   "source-image": {
+    "url": "screenshots/pstore/3-explorar-escuro.png",
+    "width": 1040,
+    "height": 680
+   },
+   "thumbnails": []
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.ptext",
+ "Package": "ptext",
+ "Name": {
+  "C": "PText"
+ },
+ "Summary": {
+  "C": "Native, lightweight and minimalist text editor for Perspicio OS",
+  "pt-BR": "Editor de texto nativo, leve e minimalista do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/ptext"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "ptext.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "ptext",
+  "cached": [
+   {
+    "name": "ptext_ptext.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "ptext_ptext.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "ptext_ptext.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Utility",
+  "TextEditor"
+ ],
+ "Keywords": {
+  "C": [
+   "text",
+   "editor",
+   "notepad",
+   "code",
+   "txt",
+   "config",
+   "markdown",
+   "texto",
+   "editor",
+   "bloco de notas",
+   "anotações",
+   "código",
+   "configuração"
+  ]
+ },
+ "Description": {
+  "C": "<p>PText is the text editor of Perspicio OS: simple enough for a quick note, efficient for configuration files and capable enough for code. It opens ready to type, with the Liquid Glass look of Perspicio OS.</p><ul><li>Tabs, search and replace with regular expressions, go to line</li><li>Syntax highlighting for hundreds of languages (KSyntaxHighlighting)</li><li>Keeps the original encoding and line endings; never loses data silently</li><li>Automatic recovery of unsaved documents after a crash</li><li>Large files open in a fast read-only view</li><li>No telemetry, no tracking, works offline</li></ul>",
+  "pt-BR": "<p>O PText é o editor de texto do Perspicio OS: simples para uma anotação rápida, eficiente para arquivos de configuração e capaz o bastante para código. Abre pronto para escrever, com o visual Liquid Glass do Perspicio OS.</p><ul><li>Abas, pesquisa e substituição com expressões regulares, ir para a linha</li><li>Destaque de sintaxe para centenas de linguagens (KSyntaxHighlighting)</li><li>Preserva a codificação e os finais de linha originais; nunca perde dados em silêncio</li><li>Recuperação automática de documentos não salvos depois de uma falha</li><li>Arquivos grandes abrem numa visualização rápida, só para leitura</li><li>Sem telemetria, sem rastreamento, funciona sem internet</li></ul>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/ptext/1-editor.png",
+    "width": 962,
+    "height": 642
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/ptext/2-pesquisa-escuro.png",
+    "width": 962,
+    "height": 642
+   },
+   "thumbnails": []
+  },
+  {
+   "source-image": {
+    "url": "screenshots/ptext/3-linguagens.png",
+    "width": 962,
+    "height": 642
+   },
+   "thumbnails": []
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pulse",
+ "Package": "pulse",
+ "Name": {
+  "C": "Pulse"
+ },
+ "Summary": {
+  "C": "Lightweight system monitor for Perspicio OS",
+  "pt-BR": "Monitor de sistema leve do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pulse"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pulse.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pulse",
+  "cached": [
+   {
+    "name": "pulse_pulse.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pulse_pulse.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pulse_pulse.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "System",
+  "Monitor"
+ ],
+ "Keywords": {
+  "C": [
+   "cpu",
+   "memory",
+   "process",
+   "task manager",
+   "monitor",
+   "performance",
+   "memória",
+   "processos",
+   "gerenciador de tarefas",
+   "desempenho",
+   "disco",
+   "rede"
+  ]
+ },
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pulse/1-visao-geral.png",
+    "width": 920,
+    "height": 600
+   },
+   "thumbnails": [],
+   "default": true
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pvault",
+ "Package": "pvault",
+ "Name": {
+  "C": "PVault"
+ },
+ "Summary": {
+  "C": "Passwords, two-factor codes and secure notes for Perspicio OS",
+  "pt-BR": "Senhas, códigos de verificação e notas seguras do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pvault"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pvault.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pvault",
+  "cached": [
+   {
+    "name": "pvault_pvault.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pvault_pvault.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pvault_pvault.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Utility",
+  "Qt"
+ ],
+ "Keywords": {
+  "C": [
+   "password",
+   "2fa",
+   "totp",
+   "otp",
+   "authenticator",
+   "keepass",
+   "kdbx",
+   "notes",
+   "senha",
+   "senhas",
+   "autenticador",
+   "verificação",
+   "cofre",
+   "notas"
+  ]
+ },
+ "Description": {
+  "C": "<p>Password manager, authenticator and secure notes in two separate KeePass (KDBX 4) vaults.</p><ul><li>TOTP, HOTP and Steam codes, with QR codes</li><li>Import and export for the most used password managers and authenticators</li><li>Automatic lock and encrypted backups</li></ul><p>Works offline. No accounts, no cloud, no telemetry.</p>",
+  "pt-BR": "<p>Gerenciador de senhas, autenticador e notas seguras em dois cofres KeePass (KDBX 4) separados.</p>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pvault/1-senhas.png",
+    "width": 1000,
+    "height": 660
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/pvault/2-autenticador.png",
+    "width": 1000,
+    "height": 660
+   },
+   "thumbnails": []
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.pzip",
+ "Package": "pzip",
+ "Name": {
+  "C": "PZip"
+ },
+ "Summary": {
+  "C": "Open, create and extract compressed files",
+  "pt-BR": "Abrir, criar e extrair arquivos compactados"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/pzip"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "pzip.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "pzip",
+  "cached": [
+   {
+    "name": "pzip_pzip.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "pzip_pzip.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "pzip_pzip.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "Utility",
+  "Archiving",
+  "Compression"
+ ],
+ "Keywords": {
+  "C": [
+   "zip",
+   "7z",
+   "tar",
+   "rar",
+   "gz",
+   "xz",
+   "archive",
+   "compress",
+   "extract",
+   "compactar",
+   "descompactar",
+   "extrair"
+  ]
+ },
+ "Description": {
+  "C": "<p>PZip is the archive manager of Perspicio OS: small, safe and offline, with the Liquid Glass look of the system.</p><ul><li>ZIP, 7Z, TAR, GZ, XZ and BZ2, plus RAR extraction</li><li>Password protection in ZIP and 7Z</li><li>Protection against dangerous paths, links and decompression bombs</li></ul>",
+  "pt-BR": "<p>O PZip é o gerenciador de arquivos compactados do Perspicio OS: pequeno, seguro e sem internet, com o visual Liquid Glass do sistema.</p><ul><li>ZIP, 7Z, TAR, GZ, XZ e BZ2, além de extração de RAR</li><li>Proteção por senha em ZIP e 7Z</li><li>Proteção contra caminhos e links perigosos e contra arquivos feitos para encher o disco</li></ul>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/pzip/1-claro.png",
+    "width": 720,
+    "height": 460
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/pzip/2-escuro.png",
+    "width": 720,
+    "height": 460
+   },
+   "thumbnails": []
+  }
+ ]
+}
+---
+{
+ "Type": "desktop-application",
+ "ID": "org.perspicioos.vox",
+ "Package": "vox",
+ "Name": {
+  "C": "Vox"
+ },
+ "Summary": {
+  "C": "Terminal of Perspicio OS",
+  "pt-BR": "Terminal do Perspicio OS"
+ },
+ "Developer": {
+  "id": "org.perspicioos",
+  "name": {
+   "C": "Perspicio OS"
+  }
+ },
+ "Url": {
+  "homepage": "https://github.com/PerspicioOS/vox"
+ },
+ "Launchable": {
+  "desktop-id": [
+   "vox.desktop"
+  ]
+ },
+ "Icon": {
+  "stock": "vox",
+  "cached": [
+   {
+    "name": "vox_vox.png",
+    "width": 48,
+    "height": 48
+   },
+   {
+    "name": "vox_vox.png",
+    "width": 64,
+    "height": 64
+   },
+   {
+    "name": "vox_vox.png",
+    "width": 128,
+    "height": 128
+   }
+  ]
+ },
+ "Categories": [
+  "System",
+  "TerminalEmulator"
+ ],
+ "Keywords": {
+  "C": [
+   "terminal",
+   "shell",
+   "console",
+   "command line",
+   "prompt",
+   "bash",
+   "zsh",
+   "fish",
+   "linha de comando",
+   "comandos"
+  ]
+ },
+ "Description": {
+  "C": "<p>Vox is a light, modern terminal emulator with the Liquid Glass look of Perspicio OS. It works with the shells already installed (Bash, Zsh, Fish) and runs full-screen programs such as nano, vim, htop, less, tmux and SSH.</p><ul><li>Tabs, search, light and dark themes</li><li>16, 256 and true color, Unicode</li><li>No telemetry, no tracking, works offline</li></ul>",
+  "pt-BR": "<p>O Vox é um terminal leve e moderno, com o visual Liquid Glass do Perspicio OS. Funciona com os shells já instalados (Bash, Zsh, Fish) e com programas de tela cheia como nano, vim, htop, less, tmux e SSH.</p><ul><li>Abas, pesquisa, tema claro e escuro</li><li>16, 256 cores e cor real (true color), Unicode</li><li>Sem telemetria, sem rastreamento, funciona sem internet</li></ul>"
+ },
+ "ProjectLicense": "MIT",
+ "Screenshots": [
+  {
+   "source-image": {
+    "url": "screenshots/vox/1-terminal.png",
+    "width": 860,
+    "height": 540
+   },
+   "thumbnails": [],
+   "default": true
+  },
+  {
+   "source-image": {
+    "url": "screenshots/vox/2-configuracoes.png",
+    "width": 780,
+    "height": 580
+   },
+   "thumbnails": []
+  }
+ ]
+}
