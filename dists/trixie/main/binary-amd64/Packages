@@ -272,7 +272,7 @@ Description: tema opcional de login Qt6 do Perspicio OS
  Nao seleciona o tema automaticamente e nao altera configuracoes de sessao.
 
 Package: perspicio-shell
-Version: 0.2.0~teste5+ui3
+Version: 0.2.0
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
 Installed-Size: 1941
@@ -281,11 +281,11 @@ Recommends: perspicio-branding, pipewire-pulse, plasma-nm, plasma-pa, sddm | x-d
 Homepage: https://github.com/PerspicioOS/perspicio-shell
 Priority: optional
 Section: x11
-Filename: pool/main/p/perspicio-shell/perspicio-shell_0.2.0~teste5+ui3_amd64.deb
-Size: 487764
-SHA256: 745a8ea4bff6adf15556f41526bfd77ae88f7da52ddceeb0c335f7ca16f594e9
-SHA1: 3c802a3ce650bc636fee73ae98c498b421e65298
-MD5sum: 186ab201a6b2c9e3b9fe36fe5f74a151
+Filename: pool/main/p/perspicio-shell/perspicio-shell_0.2.0_amd64.deb
+Size: 487636
+SHA256: d07106009c044512582e43f1aac5a5faa6ba59bce3f7d22a9216bf46c291e83e
+SHA1: 73d9231c9e20764102098250d01094e3c185bb10
+MD5sum: 2eb8ae3c94c405346f495006d546706c
 Description: shell gráfica do Perspicio OS
  Barra superior fina, dock flutuante e lançador em tela cheia do Perspicio OS,
  com indicadores de rede, som, brilho, bateria, notificações e calendário,
