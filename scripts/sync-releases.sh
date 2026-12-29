@@ -13,7 +13,7 @@ if [[ ! -f "$POLICY" || ! -r "$POLICY" || ! -s "$POLICY" ]]; then
     exit 1
 fi
 
-for required in fine vox pimage ptext pmedia ppdf pshot pcalc pzip pulse pconfig pstore pemoji pvault perspicio-ui perspicio-core perspicio-branding; do
+for required in fine vox pimage ptext pmedia ppdf pshot pcalc pzip pulse pconfig pstore pemoji pvault perspicio-ui perspicio-core perspicio-branding perspicio-shell; do
     if ! grep -Fxq "$required" "$POLICY"; then
         echo "ERRO: proveniencia obrigatoria ausente para $required" >&2
         exit 1
@@ -59,6 +59,7 @@ while IFS= read -r repo; do
                 echo "Ignorando pacote legado: $package"
                 continue
                 ;;
+            perspicio-shell:perspicio-sddm-theme) ;;
             perspicio-ui:qml6-module-perspicio-ui) ;;
             perspicio-ui:perspicio-ui-gallery) ;;
             perspicio-core:perspicio-core|perspicio-core:perspicio-defaults|perspicio-core:perspicio-desktop|perspicio-core:perspicio-release|perspicio-core:perspicio-kwin-fix) ;;

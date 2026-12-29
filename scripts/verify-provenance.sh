@@ -10,7 +10,18 @@ test -f "$file"
 
 version="$(dpkg-deb -f "$file" Version)"
 
-if [[ "$tag" != "v$version" ]]; then
+expected_tag="v$version"
+# Git ref names cannot contain the Debian pre-release separator (~).
+# Accept the canonical mapping only for the Shell and its companion theme.
+if [[ "$repo" == "perspicio-shell" && "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+~teste[0-9]+(\+ui[0-9]+)?$ ]]; then
+    package="$(dpkg-deb -f "$file" Package)"
+    case "$package" in
+        perspicio-shell|perspicio-sddm-theme) expected_tag="v${version//~/-}" ;;
+        *) exit 1 ;;
+    esac
+fi
+
+if [[ "$tag" != "$expected_tag" ]]; then
     echo "ERRO: tag incompativel com a versao" >&2
     exit 1
 fi
