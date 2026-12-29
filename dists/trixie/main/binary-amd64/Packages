@@ -271,6 +271,32 @@ Description: tema opcional de login Qt6 do Perspicio OS
  Usa exclusivamente a autenticacao e acoes nativas do SDDM.
  Nao seleciona o tema automaticamente e nao altera configuracoes de sessao.
 
+Package: perspicio-shell
+Version: 0.2.0~teste5+ui3
+Architecture: amd64
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 1941
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6pulseaudioqt5 (>= 1.6.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkwaylandclient6 (>= 4:6.3), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8), libqt6qml6 (>= 6.8), libqt6quick6 (>= 6.8), libqt6quickcontrols2-6 (>= 6.8), libstdc++6 (>= 5), dbus-user-session, kded6, kwin-wayland (>= 4:6.3), network-manager, plasma-workspace (>= 4:6.3), plasma-desktop-data (>= 4:6.3), libkscreenlocker6 (>= 6.3), polkit-kde-agent-1, powerdevil, qml6-module-org-kde-layershell (>= 6.3), qml6-module-perspicio-ui (>= 0.1.5), qml6-module-perspicio-ui (<< 0.2~), qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, qt6-wayland, upower, util-linux, xwayland
+Recommends: perspicio-branding, pipewire-pulse, plasma-nm, plasma-pa, sddm | x-display-manager, xdg-desktop-portal-kde
+Homepage: https://github.com/PerspicioOS/perspicio-shell
+Priority: optional
+Section: x11
+Filename: pool/main/p/perspicio-shell/perspicio-shell_0.2.0~teste5+ui3_amd64.deb
+Size: 487764
+SHA256: 745a8ea4bff6adf15556f41526bfd77ae88f7da52ddceeb0c335f7ca16f594e9
+SHA1: 3c802a3ce650bc636fee73ae98c498b421e65298
+MD5sum: 186ab201a6b2c9e3b9fe36fe5f74a151
+Description: shell gráfica do Perspicio OS
+ Barra superior fina, dock flutuante e lançador em tela cheia do Perspicio OS,
+ com indicadores de rede, som, brilho, bateria, notificações e calendário,
+ bandeja do sistema e o visual Liquid Glass da Perspicio UI.
+ .
+ Usa o KWin em Wayland como gerenciador de janelas e aparece na tela de login
+ como a sessão "Perspicio Shell". A sessão do KDE Plasma continua instalada,
+ sem alterações, e continua sendo a padrão.
+ .
+ Sem telemetria e sem internet.
+
 Package: perspicio-ui-gallery
 Source: perspicio-ui
 Version: 0.1.5
