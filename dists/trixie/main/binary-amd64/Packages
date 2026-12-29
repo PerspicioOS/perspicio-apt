@@ -252,6 +252,25 @@ Description: identificação e versão do Perspicio OS
  Instalar este pacote não muda a identificação do sistema: um Debian usado
  para desenvolvimento continua sendo Debian.
 
+Package: perspicio-sddm-theme
+Version: 0.1.0~teste2
+Architecture: all
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Installed-Size: 72
+Depends: sddm (>= 0.21), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel
+Recommends: perspicio-branding
+Priority: optional
+Section: x11
+Filename: pool/main/p/perspicio-sddm-theme/perspicio-sddm-theme_0.1.0~teste2_all.deb
+Size: 7144
+SHA256: 3507568c5bd01b2727167b68e656b473fbdcccf7fc8f83509ae18f5c01d5228f
+SHA1: a783ed36470d7f08b9c44cc7fed7a842510597b8
+MD5sum: 2205e9f07a80abb0036c47c632339757
+Description: tema opcional de login Qt6 do Perspicio OS
+ Tema visual do SDDM com painel central e seletor de sessao discreto.
+ Usa exclusivamente a autenticacao e acoes nativas do SDDM.
+ Nao seleciona o tema automaticamente e nao altera configuracoes de sessao.
+
 Package: perspicio-ui-gallery
 Source: perspicio-ui
 Version: 0.1.5

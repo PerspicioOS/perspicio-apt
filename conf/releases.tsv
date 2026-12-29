@@ -24,6 +24,7 @@ perspicio-core	947795856	perspicio-release_0.1.2_all.deb	4628	2026-12-26T17:48:0
 perspicio-core	947795859	perspicio-core_0.1.2_all.deb	5724	2026-12-26T17:48:06Z	sha256:54f923f8910e22ab245ce47f52f5a6020129b1376188d64cda8b4e2322f6106f
 perspicio-core	947795860	perspicio-desktop_0.1.2_all.deb	2868	2026-12-26T17:48:06Z	sha256:ad8af28ee73d75bab8fff94c8958ebd8786af58cde3cab0836b1f94f3e52cb1e
 perspicio-core	947795863	perspicio-kwin-fix_0.1.2_all.deb	6252	2026-12-26T17:48:06Z	sha256:845dcaf0b2afb0f1d4366995f9d7c2e31a7f74a2eecb8f126cf3b6fa6c4bf2aa
+perspicio-shell	964690059	perspicio-sddm-theme_0.1.0.teste2_all.deb	7144	2026-12-29T11:28:41Z	sha256:3507568c5bd01b2727167b68e656b473fbdcccf7fc8f83509ae18f5c01d5228f
 perspicio-ui	918158297	qml6-module-perspicio-ui_0.1.1_amd64.deb	191348	2026-12-21T22:16:16Z	sha256:1bb24d9a6ecff86a0a1807b6c350fcfa3c1c46bac17e1f4f61308db14e4ff055
 perspicio-ui	918158443	perspicio-ui-gallery_0.1.1_amd64.deb	91680	2026-12-21T22:16:17Z	sha256:013f76c52901ea064b0ad71d070e444be7b710bd1d9aa17181c57f3442e938bd
 perspicio-ui	927744090	qml6-module-perspicio-ui_0.1.2_amd64.deb	191408	2026-12-23T11:53:21Z	sha256:95f59d276efab38cce6ef2c5f56fcb362d3549b878a5f431842e6ca0186056ef
