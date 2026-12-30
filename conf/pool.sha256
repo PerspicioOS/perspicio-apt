@@ -1,4 +1,4 @@
-1cea5cbfc85532f00bdfa9ed5f8ca461dc679da5a08545cf76a4e405e3bf1378  pool/main/f/fine/fine_0.2.1_amd64.deb
+4c748d397cf7a210892eac4f8ddda05362cbe53fe6439c5fccb07f5f284fff77  pool/main/f/fine/fine_0.2.2_amd64.deb
 e75ef74bc14d769faa697560f4b49daef4ef7a34ac0a279f893ffb2c7a1194c1  pool/main/p/pcalc/pcalc_0.1.2_amd64.deb
 30769bef4cb3536f9746112038311b6b18c48fa757cb10e911ade1763e49f920  pool/main/p/pconfig/pconfig_0.1.4_amd64.deb
 5d2162c87ecfe94853e6a797111a0a480f98c79fc9e04e55214b074d290a57d8  pool/main/p/pemoji/pemoji_0.1.0_amd64.deb
@@ -17,9 +17,9 @@ d07106009c044512582e43f1aac5a5faa6ba59bce3f7d22a9216bf46c291e83e  pool/main/p/pe
 613f897245409c65ddbd1225a5dab16370ea8fe9f18e4f7ca84651fcf34911bd  pool/main/p/pmedia/pmedia_0.1.3_amd64.deb
 b090523fd3e23454a68efb038ae17987bfef98b72778e63a93b1aefd38109c0f  pool/main/p/ppdf/ppdf_0.1.1_amd64.deb
 97c88c1015808e6cfcbacc736a86c444ab404058d07c3f614c4caa31252a7375  pool/main/p/pshot/pshot_0.1.2_amd64.deb
-7cafa776a50ab6b7850da153ae6338c0f03659e81b658e421f3cfd767184893a  pool/main/p/pstore/pstore_0.1.8_amd64.deb
+696dfee89a8ee3c6d46e7032d2ba75d23b1996ae680760489d3ee073189b75c0  pool/main/p/pstore/pstore_0.1.9_amd64.deb
 c97a3cb88279a06ef5d28287367f8706722ea44ee111f23dc9a3ad83b8183158  pool/main/p/ptext/ptext_0.1.3_amd64.deb
-1b69f348602a7ca2f07154333cd26914d6f88e2254dcc60f72e0074596602d2f  pool/main/p/pulse/pulse_0.1.2_amd64.deb
+d2bed0c9c67812c8e5d5eb8f06972b561b24e9ce593225bde57cd9b324a333a5  pool/main/p/pulse/pulse_0.1.3_amd64.deb
 c8d7ba942af27b17b14a5c14dedd8fb12548dc943fd1bf5ea458ae0069f5fab5  pool/main/p/pvault/pvault_0.1.3_amd64.deb
 c1175b315631b5785675345590c314c248aa6608716c0129831d0e68d148dce5  pool/main/p/pzip/pzip_0.1.1_amd64.deb
 cf430d9c3dc65640face5fadda2bb542eae678f659ef60bf84cf5b9201bc2f08  pool/main/s/scout/scout_0.3.0_amd64.deb
