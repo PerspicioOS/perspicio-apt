@@ -619,22 +619,22 @@ Description: Perspicio UI - biblioteca de interfaces do Perspicio OS (módulo QM
  Os aplicativos usam com "import Perspicio.UI". Sem rede, sem telemetria.
 
 Package: scout
-Version: 0.2.0
+Version: 0.3.0
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 933
-Depends: libc6 (>= 2.36), libgcc-s1 (>= 3.0), libkf6baloo6 (>= 6.6), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.6), libkf6kiogui6 (>= 6.6), libkf6service-bin, libkf6service6 (>= 6.6), libkf6windowsystem6 (>= 6.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8), libqt6gui6 (>= 6.8), libqt6qml6 (>= 6.8), libqt6quick6 (>= 6.8), libqt6quickcontrols2-6 (>= 6.8), libstdc++6 (>= 11), default-dbus-session-bus | dbus-session-bus, qml6-module-org-kde-layershell (>= 6.3), qml6-module-perspicio-ui (>= 0.1.5), qml6-module-perspicio-ui (<< 0.2~), qml6-module-qtqml, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, qt6-wayland, shared-mime-info
+Installed-Size: 1135
+Depends: libc6 (>= 2.36), libgcc-s1 (>= 3.0), libkf6baloo6 (>= 6.6), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.6), libkf6kiogui6 (>= 6.6), libkf6service-bin, libkf6service6 (>= 6.6), libkf6windowsystem6 (>= 6.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8), libqt6gui6 (>= 6.8), libqt6qml6 (>= 6.8), libqt6quick6 (>= 6.8), libqt6quickcontrols2-6 (>= 6.8), libsqlite3-0 (>= 3.6.1), libstdc++6 (>= 11), default-dbus-session-bus | dbus-session-bus, qml6-module-org-kde-layershell (>= 6.3), qml6-module-perspicio-ui (>= 0.1.5), qml6-module-perspicio-ui (<< 0.2~), qml6-module-qtqml, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, qt6-wayland, shared-mime-info
 Recommends: kwin-wayland (>= 4:6.3), fine
-Suggests: baloo6, pcalc, pconfig, perspicio-shell
+Suggests: baloo6, pcalc, pconfig, perspicio-shell, pstore, pulse, vox
 Homepage: https://github.com/PerspicioOS/scout
 Priority: optional
 Section: utils
 X-PStore-Name: Scout
-Filename: pool/main/s/scout/scout_0.2.0_amd64.deb
-Size: 260192
-SHA256: 37c4f10b14fb1fe99ef76c2e6d74c4bcc184af4e213269290a01a19ec01dc55b
-SHA1: 4b36336e2fdb0d7f0413a58612b9491d9cc05762
-MD5sum: 5570b0dc20325ea2a35872e855ff4730
+Filename: pool/main/s/scout/scout_0.3.0_amd64.deb
+Size: 319648
+SHA256: cf430d9c3dc65640face5fadda2bb542eae678f659ef60bf84cf5b9201bc2f08
+SHA1: 69b05e3f04b411e3e78605f72ba05cd659f67ccd
+MD5sum: 1ad9fad5fb1d2d6c0382daf2f62cbe51
 Description: busca universal do Perspicio OS
  Barra de pesquisa flutuante com o visual Liquid Glass da Perspicio UI, aberta
  com Meta+Espaço. Encontra aplicativos, arquivos e pastas enquanto se digita,
@@ -642,7 +642,9 @@ Description: busca universal do Perspicio OS
  sistema.
  .
  Faz contas na própria barra e abre as configurações do sistema na seção certa
- do PConfig, quando ele está instalado.
+ do PConfig, quando ele está instalado. Com @, a pesquisa fica em um assunto só:
+ locais, processos (Pulse), aplicativos da loja (PStore) ou pastas para abrir no
+ terminal (Vox), entre outros. Cada integração só existe com o aplicativo dela.
  .
  Usa o índice do Baloo quando ele está ativo; sem ele, lê os nomes da pasta
  pessoal na hora, de forma limitada. Fica em segundo plano com pouca memória e
