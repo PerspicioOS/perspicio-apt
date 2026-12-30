@@ -387,7 +387,7 @@ Description: PMedia - reprodutor universal de mídia do Perspicio OS
  Substitui o Audire (nome antigo deste aplicativo) e aproveita os dados dele.
 
 Package: ppdf
-Version: 0.1.1
+Version: 0.1.2
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
 Installed-Size: 1304
@@ -397,11 +397,11 @@ Homepage: https://github.com/PerspicioOS/ppdf
 Priority: optional
 Section: text
 X-PStore-Name: PPDF
-Filename: pool/main/p/ppdf/ppdf_0.1.1_amd64.deb
-Size: 358896
-SHA256: b090523fd3e23454a68efb038ae17987bfef98b72778e63a93b1aefd38109c0f
-SHA1: b76775192f36e51b38ee2160c5da63e35319b370
-MD5sum: f9d218909256c3facd843cb0451e7dc0
+Filename: pool/main/p/ppdf/ppdf_0.1.2_amd64.deb
+Size: 358464
+SHA256: bb5533ae5eec6e414cc3211aae94842ecc4572d29215564ad9f6834d6290485d
+SHA1: a58210eb380c581b26eb73d6480817e880d5c813
+MD5sum: a15aaacfc1679b21f527c501da813924
 Description: PPDF - visualizador de PDF do Perspicio OS
  Visualizador de documentos PDF nativo, leve e minimalista do Perspicio OS,
  feito em C++ com Qt 6. Abas, miniaturas, sumário, pesquisa, seleção e
@@ -449,7 +449,7 @@ Description: PShot - captura e edição rápida de tela do Perspicio OS
  Instalar o PShot não altera o Spectacle nem os atalhos existentes.
 
 Package: pstore
-Version: 0.1.9
+Version: 0.1.10
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
 Installed-Size: 2530
@@ -460,11 +460,11 @@ Homepage: https://github.com/PerspicioOS/pstore
 Priority: optional
 Section: admin
 X-PStore-Name: PStore
-Filename: pool/main/p/pstore/pstore_0.1.9_amd64.deb
-Size: 684692
-SHA256: 696dfee89a8ee3c6d46e7032d2ba75d23b1996ae680760489d3ee073189b75c0
-SHA1: f944e3f148c45a67779954c63119f485d0ee2e8f
-MD5sum: 8026a004c0c50fb4735e1b33dd7d4a24
+Filename: pool/main/p/pstore/pstore_0.1.10_amd64.deb
+Size: 684684
+SHA256: e11607545b44a7ca51760c17c82f15a6660a723922e4c8d6d3ef9ea3e554a312
+SHA1: cf1bf50bcc2f5a8ff60d2df3fc11b29c2a3c3f77
+MD5sum: baba5a1ae2675a99fa56da81b8cbf8aa
 Description: loja de aplicativos do Perspicio OS
  Fast, minimalist and native app store for Perspicio OS.
  Your apps. Your choice.
@@ -479,24 +479,24 @@ Description: loja de aplicativos do Perspicio OS
  Discover nem muda os aplicativos padrão.
 
 Package: ptext
-Version: 0.1.3
+Version: 0.1.4
 Architecture: amd64
 Maintainer: Perspicio OS <contato@perspicio.invalid>
-Installed-Size: 1835
+Installed-Size: 1844
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6syntaxhighlighting6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7), libqt6network6 (>= 6.7), libqt6qml6 (>= 6.7), libqt6quick6 (>= 6.7), libqt6quickcontrols2-6 (>= 6.7), libstdc++6 (>= 5), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-templates, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, qml6-module-perspicio-ui (>= 0.1.0), qml6-module-perspicio-ui (<< 0.2~), qt6-svg-plugins
 Recommends: fonts-hack | fonts-dejavu-core, breeze-icon-theme, xdg-utils
 Conflicts: textus (<< 0.1.1~)
 Replaces: textus (<< 0.1.1~)
-Provides: textus (= 0.1.3)
+Provides: textus (= 0.1.4)
 Homepage: https://github.com/PerspicioOS/ptext
 Priority: optional
 Section: editors
 X-PStore-Name: PText
-Filename: pool/main/p/ptext/ptext_0.1.3_amd64.deb
-Size: 482708
-SHA256: c97a3cb88279a06ef5d28287367f8706722ea44ee111f23dc9a3ad83b8183158
-SHA1: c93fe3f4d8838c55720ddc598840864756a081ad
-MD5sum: 8bc9312bc3b70d289c74afe3a6ab5834
+Filename: pool/main/p/ptext/ptext_0.1.4_amd64.deb
+Size: 483496
+SHA256: 3619ff7837fe3e4b16d2e0664f598b467d02b597f62101fe7ff66155bf0031d1
+SHA1: abf2ad5de25a69846fc258239aa94fbdd9c26816
+MD5sum: 5a6292e16c4aa6a23570b25416643ee6
 Description: PText - editor de texto do Perspicio OS
  Editor de texto nativo, leve e minimalista do Perspicio OS, feito em C++
  com Qt 6. Simples para uma anotação, eficiente para arquivos de
