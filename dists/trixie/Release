@@ -2,43 +2,43 @@ Origin: Perspicio OS
 Label: Perspicio OS
 Suite: alpha
 Codename: trixie
-Date: Wed, 30 Dec 2026 10:00:12 UTC
+Date: Wed, 30 Dec 2026 12:29:18 UTC
 Architectures: amd64
 Components: main
 Description: Official Perspicio OS package repository
 MD5Sum:
- 6271d621e6fbe7bfa69d886bdd848847 31562 main/dep11/Components-amd64.yml
- 2c752d76326d1df1cd757276e544c23b 7329 main/dep11/Components-amd64.yml.gz
+ d16c13aef574824b073914ad1c82672b 31857 main/dep11/Components-amd64.yml
+ 3c544609f5e6f2ac76857745a94781a1 7440 main/dep11/Components-amd64.yml.gz
  bd481f606bc8ecc8415ea087b185d493 112640 main/dep11/icons-128x128.tar
  3fa46bb39286c5850de2bde1bf4497be 94739 main/dep11/icons-128x128.tar.gz
  d7d46980cc3d56b197efb7ab990177e8 51200 main/dep11/icons-48x48.tar
  172603164006fdced2ecd452e97b0923 30295 main/dep11/icons-48x48.tar.gz
  1a36c06bec6ecde20c4a8fa3d349f2e3 61440 main/dep11/icons-64x64.tar
  9709f414fc26ee5d29dd4d6ab220c5c1 41226 main/dep11/icons-64x64.tar.gz
- 2475035cdbdb3c274acd78cea0c8994e 39369 main/binary-amd64/Packages
- 826c00ac7a9c8d12345cd3b13cc634cd 11493 main/binary-amd64/Packages.gz
+ 878728d63e15d2e3f25cf232b792cf6e 39697 main/binary-amd64/Packages
+ 4e467715e81c10eaa66cb0760e154e90 11628 main/binary-amd64/Packages.gz
  a211d9a75aaa5ca31b62e39a873cac20 146 main/binary-amd64/Release
 SHA1:
- e2a97a2c1d0b64d1acf9ad2513d4fc8115dde11c 31562 main/dep11/Components-amd64.yml
- f64166e72b2dd94d3b1ba300f7eee4822364db3d 7329 main/dep11/Components-amd64.yml.gz
+ 9a60451f783b6fbbce0d03508848e44506776e24 31857 main/dep11/Components-amd64.yml
+ 7a59430d0ba5db43d97c2d6f54301a3ff6148dfc 7440 main/dep11/Components-amd64.yml.gz
  221b29e5187a1c2bd0fda92b593173feff3824f2 112640 main/dep11/icons-128x128.tar
  2431380f0b80d67a3d26641d0cd454770b9b362b 94739 main/dep11/icons-128x128.tar.gz
  97a456c081edbef3deb4943d0ba086f6a59a7e61 51200 main/dep11/icons-48x48.tar
  565aab8c2be575d26d1e182fed73f7e467366e6b 30295 main/dep11/icons-48x48.tar.gz
  d31f57d121ede98a6b6d22faff6501897f9f5a64 61440 main/dep11/icons-64x64.tar
  c095cd7dff4a2f6cc864a711b75bf08800e7b0ca 41226 main/dep11/icons-64x64.tar.gz
- f7982b2c776f5a72a4dcf9c91b072fe3c7353acb 39369 main/binary-amd64/Packages
- de5bc5e68516893fca918f1076e0ef7224a67aa7 11493 main/binary-amd64/Packages.gz
+ 840f3c4bf6bdb988a34abeb3cf75f636441d71b1 39697 main/binary-amd64/Packages
+ 9bcb3d347c69bfbc2e25d035f7f886f8174a8aab 11628 main/binary-amd64/Packages.gz
  078c53f41bd61a8d9e3ec78b739583f97f0c29b8 146 main/binary-amd64/Release
 SHA256:
- 9c16719fedfa347227dbe5824a454c94ea34fb58b3bc9c9517ca35ea44b3c9bc 31562 main/dep11/Components-amd64.yml
- 3c4065c2054e09269d3f9eda19e8aaf9040186ec4abcfe0539b0dd752b4f3e61 7329 main/dep11/Components-amd64.yml.gz
+ 70b20c99099a184af49d42e32eda7ebad63048c3e14d6951d9bce67a551704b1 31857 main/dep11/Components-amd64.yml
+ ea0dd7f6c6cba65f85d3c89e2b71c6050006e9ef77cfdc52d8fb0aab4863d67c 7440 main/dep11/Components-amd64.yml.gz
  2aca7c1e7ff8fa4ebe27bfad8c2f26937e3a94f4b2df92e5414b7a18af6379e8 112640 main/dep11/icons-128x128.tar
  00425f4005cf48a9230094ad64fcb0fdeec89b5506d65bbbd19466d251cef1d3 94739 main/dep11/icons-128x128.tar.gz
  450ab231128425fa1ae654d1e2f5da07d578941117313db98ebeaf11fd4086c2 51200 main/dep11/icons-48x48.tar
  f2c30cef06ec72f61616a14821b117f01dd1dd67bb55704116f2f57679ed9c92 30295 main/dep11/icons-48x48.tar.gz
  5d45dbd24a4c65ebabaf47a386b6148800e83f900fdf23c8ad80ae391bda69b4 61440 main/dep11/icons-64x64.tar
  43f6d1691a4ad2352a990a86e09e38bb1fa49aa4c104692716fd08f00a669232 41226 main/dep11/icons-64x64.tar.gz
- 3d48f7a1b6a545141562b770f0389546153783563024d44b36d93f0acb94b9f8 39369 main/binary-amd64/Packages
- 593af73300247e21c885c5107a2b84271b929e6357538544b7ece4ab855de66d 11493 main/binary-amd64/Packages.gz
+ a1e6556c44b9ed1435bf33ed9681ee2490befcd934f9241c54deff8f943df3c4 39697 main/binary-amd64/Packages
+ c943d704ff853340407bfd67ad54acb060d077e1ef40a6bbb0d7af1bcde94ed9 11628 main/binary-amd64/Packages.gz
  e2b61f467cc608c97f1317f133a8269c42f5527181d38ed512b02bd9f54e4c5f 146 main/binary-amd64/Release
